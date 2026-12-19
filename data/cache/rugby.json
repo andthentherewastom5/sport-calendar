@@ -1,15 +1,5 @@
 [
  {
-  "id": "rugby-e47febf2-e6bc-42dc-abd6-32fe48c5c823",
-  "sport": "Northampton Saints",
-  "title": "🏉 Saints v Exeter Chiefs",
-  "start": "2026-12-19T17:30:00.000Z",
-  "mins": 120,
-  "where": "Franklin's Gardens, Northampton",
-  "note": "English Premiership",
-  "alerts": "big"
- },
- {
   "id": "rugby-e44a557f-9396-4ff0-9021-735ffc030204",
   "sport": "Northampton Saints",
   "title": "🏉 Harlequins v Saints",
