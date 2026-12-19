@@ -262,6 +262,7 @@ function ics(events) {
 const html = s => String(s).replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 function page(events) {
   const uk = (d, o) => new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/London', ...o }).format(new Date(d));
+  const ukDay = d => new Intl.DateTimeFormat('en-CA', { timeZone: 'Europe/London' }).format(new Date(d)); // YYYY-MM-DD
   const sports = [...new Set(events.map(e => e.sport))];
   const alertText = { big: 'Day before + 30 min', session: '30 min', practice: '15 min', allDay: '6pm day before + 7am', morning: '7am on the day', quiet: 'None' };
   let month = '', rows = '';
@@ -271,20 +272,64 @@ function page(events) {
     const when = allDay(e) ? (e.endDay && e.endDay !== e.start ? `to ${uk(e.endDay, { day: 'numeric', month: 'short' })}` : 'All day') : uk(e.start, { hour: '2-digit', minute: '2-digit' });
     rows += `<div class="e" data-s="${html(e.sport)}"><div class="d"><b>${uk(e.start, { weekday: 'short', day: 'numeric' })}</b><span>${when}</span></div><div><b>${html(e.title)}</b><span>${html([e.where, e.note.split('\n')[0]].filter(Boolean).join(' · '))}</span></div><div class="a">🔔 ${alertText[e.alerts]}</div></div>`;
   }
+  // The calendar view is drawn in the browser from this list.
+  const data = JSON.stringify(events.map(e => ({
+    s: e.sport, t: e.title, d: allDay(e) ? e.start : ukDay(e.start), e: allDay(e) && e.endDay !== e.start ? e.endDay : undefined,
+    tm: allDay(e) ? '' : uk(e.start, { hour: '2-digit', minute: '2-digit' }), w: e.where, n: e.note, a: alertText[e.alerts],
+  }))).replace(/</g, '\\u003c');
   return `<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>My Sport</title><style>
 :root{color-scheme:light dark;--bg:#f6f6f4;--card:#fff;--ink:#1b1c1e;--dim:#62656b;--line:#e2e2de;--go:#0b6b45}
 @media(prefers-color-scheme:dark){:root{--bg:#141517;--card:#1d1f22;--ink:#eeeeec;--dim:#a2a5ab;--line:#303236;--go:#5cc99a}}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 -apple-system,"Segoe UI",sans-serif}main{max-width:760px;margin:auto;padding:24px 16px 60px}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.45 -apple-system,"Segoe UI",sans-serif}main{max-width:760px;margin:auto;padding:24px 16px 60px}body.cal main{max-width:1180px}
 h1{margin:0;font-size:30px}p{color:var(--dim);margin:6px 0 16px}h2{font-size:17px;margin:28px 0 8px}
 a.sub{display:inline-block;background:var(--go);color:var(--card);padding:12px 18px;border-radius:10px;text-decoration:none;font-weight:600;margin-bottom:16px}
-select{font:inherit;padding:9px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);max-width:100%}
+select,button{font:inherit;color:var(--ink)}select,.nav button{padding:9px 12px;border-radius:8px;border:1px solid var(--line);background:var(--card);max-width:100%}button{cursor:pointer}button:disabled{opacity:.4;cursor:default}
+.bar{display:flex;flex-wrap:wrap;gap:10px;align-items:center}.seg{display:inline-flex;border:1px solid var(--line);border-radius:8px;overflow:hidden;background:var(--card)}.seg button{padding:9px 16px;border:0;background:none}.seg button[aria-pressed=true]{background:var(--go);color:var(--card);font-weight:600}
 .e{display:grid;grid-template-columns:76px 1fr auto;gap:12px;background:var(--card);border-bottom:1px solid var(--line);padding:11px 14px}.e span{display:block;color:var(--dim);font-size:14px}.a{color:var(--dim);font-size:13px;text-align:right;max-width:130px}
+.nav{display:flex;align-items:center;gap:8px;margin:22px 0 10px}.nav h2{margin:0 auto 0 0;font-size:21px}
+.grid{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));border-top:1px solid var(--line);border-left:1px solid var(--line)}.grid>*{border-right:1px solid var(--line);border-bottom:1px solid var(--line)}
+.wd{padding:6px 8px;font-size:13px;font-weight:600;color:var(--dim);background:var(--card)}.day{min-height:108px;padding:5px;background:var(--card)}.day.off{background:none}.day.past .n,.day.past .chip{opacity:.5}
+.n{display:inline-block;min-width:24px;height:24px;line-height:24px;text-align:center;border-radius:12px;font-size:13px;color:var(--dim)}.today .n{background:var(--go);color:var(--card);font-weight:700}
+.chip{display:-webkit-box;-webkit-box-orient:vertical;-webkit-line-clamp:2;width:100%;margin-top:3px;padding:3px 6px;border:0;border-radius:5px;background:var(--bg);text-align:left;font-size:12.5px;line-height:1.35;overflow:hidden}.chip b{margin-right:5px;color:var(--dim)}.chip:hover,.chip:focus-visible{outline:2px solid var(--go)}
+#empty{margin-top:14px}#empty button{padding:0;border:0;background:none;color:var(--go);text-decoration:underline}
+dialog{width:calc(100% - 32px);max-width:440px;padding:20px;border:1px solid var(--line);border-radius:12px;background:var(--card);color:var(--ink)}dialog::backdrop{background:rgba(0,0,0,.45)}dialog h3{margin:0 0 10px;font-size:19px}dialog p{margin:5px 0;color:var(--ink);white-space:pre-line}dialog .dim{color:var(--dim)}dialog form{margin-top:16px;text-align:right}dialog form button{padding:8px 16px;border-radius:8px;border:1px solid var(--line);background:var(--bg)}
+@media(max-width:700px){.day{min-height:72px;padding:3px}.chip{padding:2px 3px;font-size:11px;-webkit-line-clamp:1;word-break:break-all}.chip b{display:none}.wd{padding:4px;font-size:11px}}
 @media(max-width:560px){.e{grid-template-columns:66px 1fr}.a{grid-column:2;text-align:left;max-width:none}}[hidden]{display:none!important}</style></head><body><main>
 <h1>My Sport</h1><p>${events.length} events in one calendar. All times are UK time.</p>
-<a class="sub" id="sub" hidden>Add to iPhone Calendar</a><div><select id="f" aria-label="Filter by sport"><option value="">All sports (${events.length})</option>${sports.map(s => `<option value="${html(s)}">${html(s)} (${events.filter(e => e.sport === s).length})</option>`).join('')}</select></div>
-${rows}</main><script>
-if(location.protocol==='https:'){sub.href=new URL('sport.ics',location.href).href.replace('https:','webcal:');sub.hidden=false}
-f.onchange=()=>{document.querySelectorAll('.e').forEach(e=>e.hidden=f.value&&e.dataset.s!==f.value);document.querySelectorAll('h2').forEach(h=>{let n=h.nextElementSibling,s=false;while(n&&n.className==='e'){s=s||!n.hidden;n=n.nextElementSibling}h.hidden=!s})}
+<a class="sub" id="sub" hidden>Add to iPhone Calendar</a>
+<div class="bar"><div class="seg" role="group" aria-label="View"><button type="button" id="vl" aria-pressed="true">List</button><button type="button" id="vc" aria-pressed="false">Calendar</button></div><select id="f" aria-label="Filter by sport"><option value="">All sports (${events.length})</option>${sports.map(s => `<option value="${html(s)}">${html(s)} (${events.filter(e => e.sport === s).length})</option>`).join('')}</select></div>
+<div id="list">${rows}</div>
+<div id="cal" hidden><div class="nav"><h2 id="mt"></h2><button type="button" id="now">Today</button><button type="button" id="prev" aria-label="Previous month">‹</button><button type="button" id="next" aria-label="Next month">›</button></div><div class="grid" id="grid"></div><p id="empty" hidden></p></div>
+<dialog id="dlg"><h3 id="dt"></h3><p id="dw"></p><p id="dp" class="dim"></p><p id="dn" class="dim"></p><p id="da" class="dim"></p><form method="dialog"><button>Close</button></form></dialog>
+</main><script type="application/json" id="data">${data}</script><script>
+const $=id=>document.getElementById(id),EV=JSON.parse($('data').textContent);
+if(location.protocol==='https:'){$('sub').href=new URL('sport.ics',location.href).href.replace('https:','webcal:');$('sub').hidden=false}
+const el=(tag,cls,text)=>{const x=document.createElement(tag);if(cls)x.className=cls;if(text!==undefined)x.textContent=text;return x};
+const iso=t=>new Date(t).toISOString().slice(0,10),long=(k,o)=>new Date(k+'T00:00Z').toLocaleDateString('en-GB',Object.assign({timeZone:'UTC'},o));
+const today=new Intl.DateTimeFormat('en-CA',{timeZone:'Europe/London'}).format(new Date());
+let ym=today.slice(0,7),byDay={};
+function index(){byDay={};for(const e of EV){if($('f').value&&e.s!==$('f').value)continue;for(let t=Date.parse(e.d),end=Date.parse(e.e||e.d);t<=end;t+=864e5)(byDay[iso(t)]=byDay[iso(t)]||[]).push(e)}}
+function show(e){$('dt').textContent=e.t;$('dw').textContent=long(e.d,{weekday:'long',day:'numeric',month:'long',year:'numeric'})+(e.e?' to '+long(e.e,{day:'numeric',month:'long'}):e.tm?', '+e.tm:', all day');
+  for(const [id,v] of [['dp',e.w],['dn',e.n],['da','🔔 Alerts: '+e.a]]){$(id).textContent=v;$(id).hidden=!v}$('dlg').showModal()}
+function go(m){ym=m;draw()}
+function shift(by){const p=ym.split('-');go(iso(Date.UTC(+p[0],p[1]-1+by,1)).slice(0,7))}
+function draw(){const p=ym.split('-'),first=new Date(Date.UTC(+p[0],p[1]-1,1)),days=new Date(Date.UTC(+p[0],+p[1],0)).getUTCDate(),lead=(first.getUTCDay()+6)%7,g=$('grid');
+  $('mt').textContent=long(ym+'-01',{month:'long',year:'numeric'});g.replaceChildren();
+  for(const w of ['Mon','Tue','Wed','Thu','Fri','Sat','Sun'])g.append(el('div','wd',w));
+  let any=false;
+  for(let i=0;i<Math.ceil((lead+days)/7)*7;i++){const n=i-lead+1,c=el('div','day');
+    if(n<1||n>days)c.classList.add('off');else{const k=ym+'-'+String(n).padStart(2,'0');if(k===today)c.classList.add('today');if(k<today)c.classList.add('past');c.append(el('span','n',n));
+      for(const e of byDay[k]||[]){any=true;const b=el('button','chip');b.type='button';if(e.tm)b.append(el('b','',e.tm));b.append(e.t);b.title=(e.tm?e.tm+' ':'')+e.t;b.onclick=()=>show(e);c.append(b)}}
+    g.append(c)}
+  const keys=Object.keys(byDay).sort(),upcoming=keys.find(k=>k.slice(0,7)>ym),last=keys.length?keys[keys.length-1].slice(0,7):ym;
+  $('prev').disabled=ym<=today.slice(0,7);$('next').disabled=ym>=last;
+  const note=$('empty');note.hidden=any;note.replaceChildren('Nothing this month. ');
+  if(!any&&upcoming){const b=el('button','','Go to the next event, in '+long(upcoming.slice(0,7)+'-01',{month:'long',year:'numeric'}));b.type='button';b.onclick=()=>go(upcoming.slice(0,7));note.append(b)}}
+function view(v){const cal=v==='cal';document.body.classList.toggle('cal',cal);$('list').hidden=cal;$('cal').hidden=!cal;$('vl').setAttribute('aria-pressed',!cal);$('vc').setAttribute('aria-pressed',cal);try{localStorage.setItem('view',v)}catch(e){}}
+$('vl').onclick=()=>view('list');$('vc').onclick=()=>view('cal');$('prev').onclick=()=>shift(-1);$('next').onclick=()=>shift(1);$('now').onclick=()=>go(today.slice(0,7));
+$('dlg').onclick=e=>{if(e.target===$('dlg'))$('dlg').close()};
+$('f').onchange=()=>{const v=$('f').value;document.querySelectorAll('.e').forEach(e=>e.hidden=v&&e.dataset.s!==v);document.querySelectorAll('#list h2').forEach(h=>{let n=h.nextElementSibling,s=false;while(n&&n.className==='e'){s=s||!n.hidden;n=n.nextElementSibling}h.hidden=!s});index();draw()};
+index();draw();let saved='list';try{saved=localStorage.getItem('view')||'list'}catch(e){}view(saved);
 </script></body></html>`;
 }
 
