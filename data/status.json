@@ -1,11 +1,11 @@
 {
-  "checked": "2026-12-19T01:52:06.152Z",
-  "events": 234,
+  "checked": "2026-12-19T02:03:22.659Z",
+  "events": 202,
   "sources": {
     "rugby": "ok (27 upcoming)",
     "f1": "ok (120 upcoming)",
     "formulaE": "ok (21 upcoming)",
-    "darts": "ok (22 upcoming)",
+    "darts": "ok (3 upcoming)",
     "football": "ok (3 upcoming)",
     "manual": "ok (24 upcoming)"
   }

@@ -127,32 +127,59 @@ async function formulaE() {
   return out;
 }
 
+// Only this player's darts matches go in the calendar.
+const DARTS_PLAYER = 'Luke Littler';
+const dartsRound = n => n <= 64 ? 'round 1' : n <= 96 ? 'round 2' : n <= 112 ? 'round 3' : n <= 120 ? 'round 4' : n <= 124 ? 'quarter-final' : n <= 126 ? 'semi-final' : 'FINAL';
 async function darts() {
   const text = await wiki('2027 PDC World Darts Championship');
-  const out = [];
-  const days = text.split(/\{\{hidden begin/).slice(1);
-  for (const d of days) {
+  const player = cell => {
+    const flag = cell.match(/\{\{PDCFlag\|([^|}]+)([^}]*)\}\}/);
+    if (flag) return { name: flag[1].trim(), won: /\|b=1/.test(flag[2]) };
+    return { name: plain(cell.replace(/^\s*(rowspan|colspan|style)=[^|]*\|/, '')).replace(/\s+\d+\.\d+$/, '').trim(), won: /'''/.test(cell) };
+  };
+  const sessions = [];
+  for (const d of text.split(/\{\{hidden begin/).slice(1)) {
     const day = d.match(/title=\w+, (\d{1,2} \w+ 20\d\d)/)?.[1];
     if (!day) continue;
     for (const s of d.split("|+ '''").slice(1)) {
       const h = s.match(/^(Afternoon|Evening) session \((\d\d:\d\d)/);
       if (!h) continue;
-      const date = ukDate(day);
-      const matches = s.split('\n').filter(l => /^\|\s*'''\d+'''/.test(l)).map(l => l.split('||').slice(1)
-        .map(c => plain(c.replace(/^\s*(rowspan|colspan)="?\d+"?\s*\|/, '')).replace(/\s+\d+\.\d+$/, ''))
-        .filter(c => /[a-z]{2}/i.test(c) && !/winner|match|tbd|span|style/i.test(c)).slice(0, 2)).filter(p => p.length === 2);
-      const stage = { '2027-01-01': 'Quarter-finals', '2027-01-02': 'Semi-finals', '2027-01-03': 'FINAL' }[date];
-      const late = { '2027-01-02': '7.30pm', '2027-01-03': '8pm' }[date];
-      out.push({
-        id: `darts-2027-${date}-${h[1].toLowerCase()}`, sport: 'World Darts Championship',
-        title: `🎯 World Darts: ${stage ?? `${h[1]} session`}`, start: `${date}T${h[2]}:00.000Z`, mins: stage === 'FINAL' ? 180 : 240, // GMT all tournament
-        where: 'Alexandra Palace, London',
-        note: [late && `Some listings say ${late}.`, ...matches.map(p => p.join(' v '))].filter(Boolean).join('\n'),
-        alerts: ['Semi-finals', 'FINAL'].includes(stage) ? 'big' : 'session',
+      const rows = s.split('\n').filter(l => /^\|\s*'''\d+'''/.test(l)).map(l => {
+        const cells = l.split('||');
+        const rest = cells.slice(1).filter((c, i) => i > 0 || !/^\s*(rowspan="?\d+"?\s*\|\s*)?(\d|QF|SF|F)\s*$/i.test(c));
+        return { no: +cells[0].match(/\d+/)[0], a: player(rest[0] ?? ''), b: player(rest[2] ?? '') };
+      });
+      sessions.push({ date: ukDate(day), part: h[1].toLowerCase(), time: h[2], rows });
+    }
+  }
+  const all = sessions.flatMap(s => s.rows);
+  if (all.length < 100) throw new Error(`darts schedule not readable (${all.length} matches found)`);
+  const mine = r => [r.a.name, r.b.name].includes(DARTS_PLAYER);
+  // Out if he lost a match, or if a whole round's line-up is known and he isn't in it.
+  const rounds = [...new Set(all.map(r => dartsRound(r.no)))].map(name => all.filter(r => dartsRound(r.no) === name));
+  const out = all.some(r => mine(r) && (r.a.name === DARTS_PLAYER ? r.b.won : r.a.won))
+    || rounds.some(rs => rs.every(r => r.a.name && r.b.name) && !rs.some(mine));
+  const surname = DARTS_PLAYER.split(' ').at(-1), nth = ['First', 'Second', 'Third', 'Fourth', 'Fifth', 'Sixth'];
+  const events = [];
+  for (const s of sessions) {
+    const late = { '2027-01-02': '7.30pm', '2027-01-03': '8pm' }[s.date];
+    const base = { sport: 'World Darts Championship', start: `${s.date}T${s.time}:00.000Z`, mins: 240, where: 'Alexandra Palace, London', alerts: 'big' }; // GMT all tournament
+    const row = s.rows.find(mine), round = dartsRound(s.rows[0].no);
+    if (row) {
+      const other = (row.a.name === DARTS_PLAYER ? row.b.name : row.a.name) || 'TBC';
+      events.push({
+        ...base, id: `darts-2027-m${row.no}`, title: `🎯 ${surname} v ${other} (World Darts ${dartsRound(row.no)})`,
+        note: [s.rows.length > 1 && `${nth[s.rows.indexOf(row)]} of ${s.rows.length} matches in the ${s.part} session, which starts at ${s.time}.`, late && `Some listings say ${late}.`].filter(Boolean).join('\n'),
+      });
+    } else if (!out && ['semi-final', 'FINAL'].includes(round) && s.rows.some(r => !r.a.name || !r.b.name)) {
+      // Semi-finals and final each have one session, so the slot is known before the players are.
+      events.push({
+        ...base, id: `darts-2027-m${s.rows[0].no}`, title: `🎯 World Darts ${round === 'FINAL' ? 'FINAL' : 'semi-finals'} – if ${surname} gets through`,
+        note: [`This disappears if ${surname} is knocked out.`, late && `Some listings say ${late}.`].filter(Boolean).join('\n'),
       });
     }
   }
-  return out;
+  return events;
 }
 
 async function football() {
@@ -215,7 +242,7 @@ const endOf = e => allDay(e) ? Date.parse(e.endDay ?? e.start) + DAY : Date.pars
 
 function ics(events) {
   const L = ['BEGIN:VCALENDAR', 'VERSION:2.0', 'PRODID:-//My Sport//Sport Calendar//EN', 'CALSCALE:GREGORIAN', 'METHOD:PUBLISH',
-    'NAME:My Sport', 'X-WR-CALNAME:My Sport', 'REFRESH-INTERVAL;VALUE=DURATION:PT12H', 'X-PUBLISHED-TTL:PT12H'];
+    'NAME:My Sport', 'X-WR-CALNAME:My Sport', 'REFRESH-INTERVAL;VALUE=DURATION:PT3H', 'X-PUBLISHED-TTL:PT3H'];
   for (const e of events) {
     // DTSTAMP follows the event's content, so the file only changes when a fixture does.
     const h = parseInt(createHash('sha1').update(JSON.stringify(e)).digest('hex').slice(0, 6), 16);
