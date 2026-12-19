@@ -1,0 +1,32 @@
+[
+ {
+  "id": "wwc2027-2027-06-25",
+  "sport": "England Football (World Cup)",
+  "title": "⚽ England v Morocco (Women's World Cup)",
+  "start": "2027-06-25T19:00:00.000Z",
+  "mins": 120,
+  "where": "Neo Química Arena, São Paulo",
+  "note": "Provisional kick-off time",
+  "alerts": "big"
+ },
+ {
+  "id": "wwc2027-2027-06-30",
+  "sport": "England Football (World Cup)",
+  "title": "⚽ England v Colombia (Women's World Cup)",
+  "start": "2027-06-30T21:00:00.000Z",
+  "mins": 120,
+  "where": "Estádio Mineirão, Belo Horizonte",
+  "note": "Provisional kick-off time",
+  "alerts": "big"
+ },
+ {
+  "id": "wwc2027-2027-07-05",
+  "sport": "England Football (World Cup)",
+  "title": "⚽ Denmark v England (Women's World Cup)",
+  "start": "2027-07-05T19:00:00.000Z",
+  "mins": 120,
+  "where": "Estádio do Maracanã, Rio de Janeiro",
+  "note": "Provisional kick-off time",
+  "alerts": "big"
+ }
+]

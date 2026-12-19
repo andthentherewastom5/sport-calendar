@@ -1,0 +1,272 @@
+[
+ {
+  "id": "rugby-e47febf2-e6bc-42dc-abd6-32fe48c5c823",
+  "sport": "Northampton Saints",
+  "title": "🏉 Saints v Exeter Chiefs",
+  "start": "2026-12-19T17:30:00.000Z",
+  "mins": 120,
+  "where": "Franklin's Gardens, Northampton",
+  "note": "English Premiership",
+  "alerts": "big"
+ },
+ {
+  "id": "rugby-e44a557f-9396-4ff0-9021-735ffc030204",
+  "sport": "Northampton Saints",
+  "title": "🏉 Harlequins v Saints",
+  "start": "2026-12-28T17:00:00.000Z",
+  "mins": 120,
+  "where": "Allianz Stadium, London",
+  "note": "English Premiership",
+  "alerts": "big"
+ },
+ {
+  "id": "rugby-96bf8fa7-2b30-4f80-a262-4cf8920925cd",
+  "sport": "Northampton Saints",
+  "title": "🏉 Saints v Sale Sharks",
+  "start": "2027-01-03T15:00:00.000Z",
+  "mins": 120,
+  "where": "Franklin's Gardens, Northampton",
+  "note": "English Premiership",
+  "alerts": "big"
+ },
+ {
+  "id": "rugby-995c4cbb-3b76-4836-95b5-e4aca6a57fcb",
+  "sport": "Northampton Saints",
+  "title": "🏉 Montpellier Herault Rugby Club v Saints",
+  "start": "2027-01-09T17:30:00.000Z",
+  "mins": 120,
+  "where": "Septeo Stadium, Montpellier",
+  "note": "EPCR Champions Cup",
+  "alerts": "big"
+ },
+ {
+  "id": "rugby-9961922f-fa1c-4d91-b4b2-69ca136dd4c3",
+  "sport": "Northampton Saints",
+  "title": "🏉 Saints v Bulls",
+  "start": "2027-01-15T20:00:00.000Z",
+  "mins": 120,
+  "where": "Franklin's Gardens, Northampton",
+  "note": "EPCR Champions Cup",
+  "alerts": "big"
+ },
+ {
+  "id": "rugby-edab9bb1-ee78-47a8-a61c-b1554f7b421b",
+  "sport": "Northampton Saints",
+  "title": "🏉 Bath Rugby v Saints – date & time TBC",
+  "start": "2027-01-23",
+  "mins": 120,
+  "where": "Recreation Ground, Bath",
+  "note": "English Premiership\nKick-off not confirmed. The match may move to another day that weekend.",
+  "alerts": "allDay"
+ },
+ {
+  "id": "rugby-c8f398a3-2825-4b41-a1bd-25aa13ac9953",
+  "sport": "England Rugby (Men)",
+  "title": "🏉 Ireland v England",
+  "start": "2027-02-05T20:10:00.000Z",
+  "mins": 120,
+  "where": "Aviva Stadium, Dublin",
+  "note": "Six Nations",
+  "alerts": "big"
+ },
+ {
+  "id": "rugby-02ea0c27-c4e9-4195-95f9-809f36683956",
+  "sport": "England Rugby (Men)",
+  "title": "🏉 England v France",
+  "start": "2027-02-14T15:10:00.000Z",
+  "mins": 120,
+  "where": "Allianz Stadium, London",
+  "note": "Six Nations",
+  "alerts": "big"
+ },
+ {
+  "id": "rugby-db24d247-a5a5-4b5f-855c-58cd54766cc4",
+  "sport": "England Rugby (Men)",
+  "title": "🏉 England v Italy",
+  "start": "2027-02-20T16:40:00.000Z",
+  "mins": 120,
+  "where": "Allianz Stadium, London",
+  "note": "Six Nations",
+  "alerts": "big"
+ },
+ {
+  "id": "rugby-eec6a7a2-b26d-46fe-a088-5992453aadb0",
+  "sport": "England Rugby (Men)",
+  "title": "🏉 Wales v England",
+  "start": "2027-03-06T16:40:00.000Z",
+  "mins": 120,
+  "where": "Principality Stadium, Cardiff",
+  "note": "Six Nations",
+  "alerts": "big"
+ },
+ {
+  "id": "rugby-8f7c8cc4-e32a-4a47-83d3-20ff006b8b75",
+  "sport": "England Rugby (Men)",
+  "title": "🏉 England v Scotland",
+  "start": "2027-03-13T16:40:00.000Z",
+  "mins": 120,
+  "where": "Allianz Stadium, London",
+  "note": "Six Nations",
+  "alerts": "big"
+ },
+ {
+  "id": "rugby-5753e541-21f9-4f56-8fdb-58c371a480f8",
+  "sport": "Northampton Saints",
+  "title": "🏉 Exeter Chiefs v Saints – date & time TBC",
+  "start": "2027-03-20",
+  "mins": 120,
+  "where": "Sandy Park, Exeter",
+  "note": "English Premiership\nKick-off not confirmed. The match may move to another day that weekend.",
+  "alerts": "allDay"
+ },
+ {
+  "id": "rugby-feb1ea24-d508-4164-9ed2-956ac55aa754",
+  "sport": "Northampton Saints",
+  "title": "🏉 Saints v Saracens – date & time TBC",
+  "start": "2027-03-27",
+  "mins": 120,
+  "where": "Franklin's Gardens, Northampton",
+  "note": "English Premiership\nKick-off not confirmed. The match may move to another day that weekend.",
+  "alerts": "allDay"
+ },
+ {
+  "id": "rugby-0bf52e62-7b16-45da-a93d-6cf86377063d",
+  "sport": "England Rugby (Women)",
+  "title": "🏉 Wales v England (Women)",
+  "start": "2027-04-10T13:45:00.000Z",
+  "mins": 120,
+  "where": "",
+  "note": "Women's Six Nations",
+  "alerts": "big"
+ },
+ {
+  "id": "rugby-d4543d37-6fd2-4041-b760-bb51d4efbc87",
+  "sport": "Northampton Saints",
+  "title": "🏉 Saints v Harlequins – date & time TBC",
+  "start": "2027-04-17",
+  "mins": 120,
+  "where": "Franklin's Gardens, Northampton",
+  "note": "English Premiership\nKick-off not confirmed. The match may move to another day that weekend.",
+  "alerts": "allDay"
+ },
+ {
+  "id": "rugby-75e8f7d7-ec15-4929-9e92-c766c12f3ae6",
+  "sport": "England Rugby (Women)",
+  "title": "🏉 England v Scotland (Women)",
+  "start": "2027-04-17T15:45:00.000Z",
+  "mins": 120,
+  "where": "Stadium of Light, Sunderland",
+  "note": "Women's Six Nations",
+  "alerts": "big"
+ },
+ {
+  "id": "rugby-8dc9008b-68a4-4241-9cd9-177554d6627d",
+  "sport": "Northampton Saints",
+  "title": "🏉 Gloucester Rugby v Saints – date & time TBC",
+  "start": "2027-04-24",
+  "mins": 120,
+  "where": "Kingsholm, Gloucester",
+  "note": "English Premiership\nKick-off not confirmed. The match may move to another day that weekend.",
+  "alerts": "allDay"
+ },
+ {
+  "id": "rugby-12c15121-9a6b-49af-8785-a6b88df2967a",
+  "sport": "England Rugby (Women)",
+  "title": "🏉 England v Italy (Women)",
+  "start": "2027-04-24T16:00:00.000Z",
+  "mins": 120,
+  "where": "Franklin's Gardens, Northampton",
+  "note": "Women's Six Nations",
+  "alerts": "big"
+ },
+ {
+  "id": "rugby-243a8f41-5715-48d1-949d-e7f68b6c4252",
+  "sport": "Northampton Saints",
+  "title": "🏉 Saints v Leicester Tigers – date & time TBC",
+  "start": "2027-05-08",
+  "mins": 120,
+  "where": "Franklin's Gardens, Northampton",
+  "note": "English Premiership\nKick-off not confirmed. The match may move to another day that weekend.",
+  "alerts": "allDay"
+ },
+ {
+  "id": "rugby-b4e0c2bb-2eb3-4774-a782-9c1b5ce70f9b",
+  "sport": "England Rugby (Women)",
+  "title": "🏉 Ireland v England (Women)",
+  "start": "2027-05-08T13:45:00.000Z",
+  "mins": 120,
+  "where": "Aviva Stadium, Dublin",
+  "note": "Women's Six Nations",
+  "alerts": "big"
+ },
+ {
+  "id": "rugby-ef9d4c5a-99dc-4f33-9a22-665642f7e3b0",
+  "sport": "Northampton Saints",
+  "title": "🏉 Sale Sharks v Saints – date & time TBC",
+  "start": "2027-05-15",
+  "mins": 120,
+  "where": "CorPacq Stadium, Manchester",
+  "note": "English Premiership\nKick-off not confirmed. The match may move to another day that weekend.",
+  "alerts": "allDay"
+ },
+ {
+  "id": "rugby-d51417bc-427d-42b1-91b8-6d6cb196cdf0",
+  "sport": "England Rugby (Women)",
+  "title": "🏉 England v France (Women)",
+  "start": "2027-05-15T15:45:00.000Z",
+  "mins": 120,
+  "where": "Allianz Stadium, London",
+  "note": "Women's Six Nations",
+  "alerts": "big"
+ },
+ {
+  "id": "rugby-cba43be3-3b3c-41c1-b9e2-6ef6f8c3dc72",
+  "sport": "Northampton Saints",
+  "title": "🏉 Newcastle Red Bulls v Saints – date & time TBC",
+  "start": "2027-05-29",
+  "mins": 120,
+  "where": "Kingston Park, Newcastle upon Tyne",
+  "note": "English Premiership\nKick-off not confirmed. The match may move to another day that weekend.",
+  "alerts": "allDay"
+ },
+ {
+  "id": "rugby-a28adecc-ae94-4a12-8d0e-9ada9cc2805f",
+  "sport": "Northampton Saints",
+  "title": "🏉 Saints v Bristol Bears",
+  "start": "2027-06-05T13:00:00.000Z",
+  "mins": 120,
+  "where": "Franklin's Gardens, Northampton",
+  "note": "English Premiership",
+  "alerts": "big"
+ },
+ {
+  "id": "rugby-5ff343b3-5114-4cf7-821f-a1fa2b358eaa",
+  "sport": "England Rugby (Men)",
+  "title": "🏉 England v Tonga",
+  "start": "2027-10-02T10:15:00.000Z",
+  "mins": 120,
+  "where": "Brisbane Stadium, Brisbane",
+  "note": "Men's Rugby World Cup",
+  "alerts": "big"
+ },
+ {
+  "id": "rugby-b21a5ee1-e7be-40a4-9620-c4cd0cc54ab1",
+  "sport": "England Rugby (Men)",
+  "title": "🏉 England v Zimbabwe",
+  "start": "2027-10-08T09:45:00.000Z",
+  "mins": 120,
+  "where": "Adelaide Oval, Adelaide",
+  "note": "Men's Rugby World Cup",
+  "alerts": "big"
+ },
+ {
+  "id": "rugby-5c2bab11-5f88-4e7a-adba-8250cae6f861",
+  "sport": "England Rugby (Men)",
+  "title": "🏉 England v Wales",
+  "start": "2027-10-16T08:45:00.000Z",
+  "mins": 120,
+  "where": "Stadium Australia, Sydney",
+  "note": "Men's Rugby World Cup",
+  "alerts": "big"
+ }
+]

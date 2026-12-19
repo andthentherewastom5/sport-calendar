@@ -1,0 +1,18 @@
+{
+  "_comment": "Events with no reliable live feed. Dates are whole days unless 'start' has a time (UTC). 'end' is the last day, inclusive.",
+  "snooker": {
+    "name": "World Snooker Championship",
+    "venue": "Crucible Theatre, Sheffield",
+    "firstDay": "2027-04-17",
+    "finalDays": ["2027-05-02", "2027-05-03"]
+  },
+  "events": [
+    { "id": "la28-opening", "emoji": "🏅", "title": "Olympics: Opening Ceremony (LA 2028)", "start": "2028-07-14", "end": "2028-07-14", "where": "Los Angeles" },
+    { "id": "la28", "emoji": "🏅", "title": "Olympics: LA 2028", "start": "2028-07-14", "end": "2028-07-30", "where": "Los Angeles", "quiet": true },
+    { "id": "la28-closing", "emoji": "🏅", "title": "Olympics: Closing Ceremony (LA 2028)", "start": "2028-07-30", "end": "2028-07-30", "where": "Los Angeles" },
+    { "id": "wow2030-opening", "emoji": "⛷️", "title": "Winter Olympics: Opening Ceremony (French Alps 2030)", "start": "2030-02-01", "end": "2030-02-01", "where": "French Alps" },
+    { "id": "wow2030", "emoji": "⛷️", "title": "Winter Olympics: French Alps 2030", "start": "2030-02-01", "end": "2030-02-17", "where": "French Alps", "quiet": true },
+    { "id": "wow2030-closing", "emoji": "⛷️", "title": "Winter Olympics: Closing Ceremony (French Alps 2030)", "start": "2030-02-17", "end": "2030-02-17", "where": "French Alps" },
+    { "id": "fwc2030", "emoji": "⚽", "title": "Football World Cup 2030 (men) starts", "start": "2030-06-08", "end": "2030-06-08", "where": "Morocco, Portugal and Spain", "note": "England have not qualified yet. England's matches will need adding once the draw is made." }
+  ]
+}

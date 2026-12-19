@@ -1,0 +1,2352 @@
+[
+ {
+  "id": "f1-2026-australian-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 Australian GP: Practice 1",
+  "start": "2026-03-06T01:30:00.000Z",
+  "mins": 60,
+  "where": "Melbourne",
+  "note": "Round 1 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-australian-grand-prix-fp2",
+  "sport": "F1",
+  "title": "🏎️ F1 Australian GP: Practice 2",
+  "start": "2026-03-06T05:00:00.000Z",
+  "mins": 60,
+  "where": "Melbourne",
+  "note": "Round 1 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-australian-grand-prix-fp3",
+  "sport": "F1",
+  "title": "🏎️ F1 Australian GP: Practice 3",
+  "start": "2026-03-07T01:30:00.000Z",
+  "mins": 60,
+  "where": "Melbourne",
+  "note": "Round 1 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-australian-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Australian GP: Qualifying",
+  "start": "2026-03-07T05:00:00.000Z",
+  "mins": 60,
+  "where": "Melbourne",
+  "note": "Round 1 of 23",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2026-australian-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 Australian GP: RACE",
+  "start": "2026-03-08T04:00:00.000Z",
+  "mins": 120,
+  "where": "Melbourne",
+  "note": "Round 1 of 23",
+  "alerts": "big"
+ },
+ {
+  "id": "f1-2026-chinese-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 Chinese GP: Practice 1",
+  "start": "2026-03-13T03:30:00.000Z",
+  "mins": 60,
+  "where": "Shanghai",
+  "note": "Round 2 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-chinese-grand-prix-sprintQualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Chinese GP: Sprint Qualifying",
+  "start": "2026-03-13T07:30:00.000Z",
+  "mins": 45,
+  "where": "Shanghai",
+  "note": "Round 2 of 23",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2026-chinese-grand-prix-sprint",
+  "sport": "F1",
+  "title": "🏎️ F1 Chinese GP: Sprint",
+  "start": "2026-03-14T03:00:00.000Z",
+  "mins": 60,
+  "where": "Shanghai",
+  "note": "Round 2 of 23",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2026-chinese-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Chinese GP: Qualifying",
+  "start": "2026-03-14T07:00:00.000Z",
+  "mins": 60,
+  "where": "Shanghai",
+  "note": "Round 2 of 23",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2026-chinese-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 Chinese GP: RACE",
+  "start": "2026-03-15T07:00:00.000Z",
+  "mins": 120,
+  "where": "Shanghai",
+  "note": "Round 2 of 23",
+  "alerts": "big"
+ },
+ {
+  "id": "f1-2026-japanese-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 Japanese GP: Practice 1",
+  "start": "2026-03-27T02:30:00.000Z",
+  "mins": 60,
+  "where": "Suzuka",
+  "note": "Round 3 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-japanese-grand-prix-fp2",
+  "sport": "F1",
+  "title": "🏎️ F1 Japanese GP: Practice 2",
+  "start": "2026-03-27T06:00:00.000Z",
+  "mins": 60,
+  "where": "Suzuka",
+  "note": "Round 3 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-japanese-grand-prix-fp3",
+  "sport": "F1",
+  "title": "🏎️ F1 Japanese GP: Practice 3",
+  "start": "2026-03-28T02:30:00.000Z",
+  "mins": 60,
+  "where": "Suzuka",
+  "note": "Round 3 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-japanese-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Japanese GP: Qualifying",
+  "start": "2026-03-28T06:00:00.000Z",
+  "mins": 60,
+  "where": "Suzuka",
+  "note": "Round 3 of 23",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2026-japanese-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 Japanese GP: RACE",
+  "start": "2026-03-29T05:00:00.000Z",
+  "mins": 120,
+  "where": "Suzuka",
+  "note": "Round 3 of 23",
+  "alerts": "big"
+ },
+ {
+  "id": "f1-2026-miami-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 Miami GP: Practice 1",
+  "start": "2026-05-01T16:00:00.000Z",
+  "mins": 60,
+  "where": "Miami",
+  "note": "Round 4 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-miami-grand-prix-sprintQualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Miami GP: Sprint Qualifying",
+  "start": "2026-05-01T20:30:00.000Z",
+  "mins": 45,
+  "where": "Miami",
+  "note": "Round 4 of 23",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2026-miami-grand-prix-sprint",
+  "sport": "F1",
+  "title": "🏎️ F1 Miami GP: Sprint",
+  "start": "2026-05-02T16:00:00.000Z",
+  "mins": 60,
+  "where": "Miami",
+  "note": "Round 4 of 23",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2026-miami-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Miami GP: Qualifying",
+  "start": "2026-05-02T20:00:00.000Z",
+  "mins": 60,
+  "where": "Miami",
+  "note": "Round 4 of 23",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2026-miami-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 Miami GP: RACE",
+  "start": "2026-05-03T17:00:00.000Z",
+  "mins": 120,
+  "where": "Miami",
+  "note": "Round 4 of 23",
+  "alerts": "big"
+ },
+ {
+  "id": "f1-2026-canadian-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 Canadian GP: Practice 1",
+  "start": "2026-05-22T16:30:00.000Z",
+  "mins": 60,
+  "where": "Montreal",
+  "note": "Round 5 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-canadian-grand-prix-sprintQualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Canadian GP: Sprint Qualifying",
+  "start": "2026-05-22T20:30:00.000Z",
+  "mins": 45,
+  "where": "Montreal",
+  "note": "Round 5 of 23",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2026-canadian-grand-prix-sprint",
+  "sport": "F1",
+  "title": "🏎️ F1 Canadian GP: Sprint",
+  "start": "2026-05-23T16:00:00.000Z",
+  "mins": 60,
+  "where": "Montreal",
+  "note": "Round 5 of 23",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2026-canadian-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Canadian GP: Qualifying",
+  "start": "2026-05-23T20:00:00.000Z",
+  "mins": 60,
+  "where": "Montreal",
+  "note": "Round 5 of 23",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2026-canadian-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 Canadian GP: RACE",
+  "start": "2026-05-24T20:00:00.000Z",
+  "mins": 120,
+  "where": "Montreal",
+  "note": "Round 5 of 23",
+  "alerts": "big"
+ },
+ {
+  "id": "f1-2026-monaco-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 Monaco GP: Practice 1",
+  "start": "2026-06-05T11:30:00.000Z",
+  "mins": 60,
+  "where": "Monte Carlo",
+  "note": "Round 6 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-monaco-grand-prix-fp2",
+  "sport": "F1",
+  "title": "🏎️ F1 Monaco GP: Practice 2",
+  "start": "2026-06-05T15:00:00.000Z",
+  "mins": 60,
+  "where": "Monte Carlo",
+  "note": "Round 6 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-monaco-grand-prix-fp3",
+  "sport": "F1",
+  "title": "🏎️ F1 Monaco GP: Practice 3",
+  "start": "2026-06-06T10:30:00.000Z",
+  "mins": 60,
+  "where": "Monte Carlo",
+  "note": "Round 6 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-monaco-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Monaco GP: Qualifying",
+  "start": "2026-06-06T14:00:00.000Z",
+  "mins": 60,
+  "where": "Monte Carlo",
+  "note": "Round 6 of 23",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2026-monaco-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 Monaco GP: RACE",
+  "start": "2026-06-07T13:00:00.000Z",
+  "mins": 120,
+  "where": "Monte Carlo",
+  "note": "Round 6 of 23",
+  "alerts": "big"
+ },
+ {
+  "id": "f1-2026-barcelona-catalunya-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 Barcelona-Catalunya GP: Practice 1",
+  "start": "2026-06-12T11:30:00.000Z",
+  "mins": 60,
+  "where": "Barcelona",
+  "note": "Round 7 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-barcelona-catalunya-grand-prix-fp2",
+  "sport": "F1",
+  "title": "🏎️ F1 Barcelona-Catalunya GP: Practice 2",
+  "start": "2026-06-12T15:00:00.000Z",
+  "mins": 60,
+  "where": "Barcelona",
+  "note": "Round 7 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-barcelona-catalunya-grand-prix-fp3",
+  "sport": "F1",
+  "title": "🏎️ F1 Barcelona-Catalunya GP: Practice 3",
+  "start": "2026-06-13T10:30:00.000Z",
+  "mins": 60,
+  "where": "Barcelona",
+  "note": "Round 7 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-barcelona-catalunya-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Barcelona-Catalunya GP: Qualifying",
+  "start": "2026-06-13T14:00:00.000Z",
+  "mins": 60,
+  "where": "Barcelona",
+  "note": "Round 7 of 23",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2026-barcelona-catalunya-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 Barcelona-Catalunya GP: RACE",
+  "start": "2026-06-14T13:00:00.000Z",
+  "mins": 120,
+  "where": "Barcelona",
+  "note": "Round 7 of 23",
+  "alerts": "big"
+ },
+ {
+  "id": "f1-2026-austrian-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 Austrian GP: Practice 1",
+  "start": "2026-06-26T11:30:00.000Z",
+  "mins": 60,
+  "where": "Spielberg",
+  "note": "Round 8 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-austrian-grand-prix-fp2",
+  "sport": "F1",
+  "title": "🏎️ F1 Austrian GP: Practice 2",
+  "start": "2026-06-26T15:00:00.000Z",
+  "mins": 60,
+  "where": "Spielberg",
+  "note": "Round 8 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-austrian-grand-prix-fp3",
+  "sport": "F1",
+  "title": "🏎️ F1 Austrian GP: Practice 3",
+  "start": "2026-06-27T10:30:00.000Z",
+  "mins": 60,
+  "where": "Spielberg",
+  "note": "Round 8 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-austrian-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Austrian GP: Qualifying",
+  "start": "2026-06-27T14:00:00.000Z",
+  "mins": 60,
+  "where": "Spielberg",
+  "note": "Round 8 of 23",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2026-austrian-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 Austrian GP: RACE",
+  "start": "2026-06-28T13:00:00.000Z",
+  "mins": 120,
+  "where": "Spielberg",
+  "note": "Round 8 of 23",
+  "alerts": "big"
+ },
+ {
+  "id": "f1-2026-british-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 British GP: Practice 1",
+  "start": "2026-07-03T11:30:00.000Z",
+  "mins": 60,
+  "where": "Silverstone",
+  "note": "Round 9 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-british-grand-prix-sprintQualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 British GP: Sprint Qualifying",
+  "start": "2026-07-03T15:30:00.000Z",
+  "mins": 45,
+  "where": "Silverstone",
+  "note": "Round 9 of 23",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2026-british-grand-prix-sprint",
+  "sport": "F1",
+  "title": "🏎️ F1 British GP: Sprint",
+  "start": "2026-07-04T11:00:00.000Z",
+  "mins": 60,
+  "where": "Silverstone",
+  "note": "Round 9 of 23",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2026-british-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 British GP: Qualifying",
+  "start": "2026-07-04T15:00:00.000Z",
+  "mins": 60,
+  "where": "Silverstone",
+  "note": "Round 9 of 23",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2026-british-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 British GP: RACE",
+  "start": "2026-07-05T14:00:00.000Z",
+  "mins": 120,
+  "where": "Silverstone",
+  "note": "Round 9 of 23",
+  "alerts": "big"
+ },
+ {
+  "id": "f1-2026-belgian-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 Belgian GP: Practice 1",
+  "start": "2026-07-17T11:30:00.000Z",
+  "mins": 60,
+  "where": "Spa-Francorchamps",
+  "note": "Round 10 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-belgian-grand-prix-fp2",
+  "sport": "F1",
+  "title": "🏎️ F1 Belgian GP: Practice 2",
+  "start": "2026-07-17T15:00:00.000Z",
+  "mins": 60,
+  "where": "Spa-Francorchamps",
+  "note": "Round 10 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-belgian-grand-prix-fp3",
+  "sport": "F1",
+  "title": "🏎️ F1 Belgian GP: Practice 3",
+  "start": "2026-07-18T10:30:00.000Z",
+  "mins": 60,
+  "where": "Spa-Francorchamps",
+  "note": "Round 10 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-belgian-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Belgian GP: Qualifying",
+  "start": "2026-07-18T14:00:00.000Z",
+  "mins": 60,
+  "where": "Spa-Francorchamps",
+  "note": "Round 10 of 23",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2026-belgian-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 Belgian GP: RACE",
+  "start": "2026-07-19T13:00:00.000Z",
+  "mins": 120,
+  "where": "Spa-Francorchamps",
+  "note": "Round 10 of 23",
+  "alerts": "big"
+ },
+ {
+  "id": "f1-2026-hungarian-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 Hungarian GP: Practice 1",
+  "start": "2026-07-24T11:30:00.000Z",
+  "mins": 60,
+  "where": "Budapest",
+  "note": "Round 11 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-hungarian-grand-prix-fp2",
+  "sport": "F1",
+  "title": "🏎️ F1 Hungarian GP: Practice 2",
+  "start": "2026-07-24T15:00:00.000Z",
+  "mins": 60,
+  "where": "Budapest",
+  "note": "Round 11 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-hungarian-grand-prix-fp3",
+  "sport": "F1",
+  "title": "🏎️ F1 Hungarian GP: Practice 3",
+  "start": "2026-07-25T10:30:00.000Z",
+  "mins": 60,
+  "where": "Budapest",
+  "note": "Round 11 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-hungarian-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Hungarian GP: Qualifying",
+  "start": "2026-07-25T14:00:00.000Z",
+  "mins": 60,
+  "where": "Budapest",
+  "note": "Round 11 of 23",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2026-hungarian-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 Hungarian GP: RACE",
+  "start": "2026-07-26T13:00:00.000Z",
+  "mins": 120,
+  "where": "Budapest",
+  "note": "Round 11 of 23",
+  "alerts": "big"
+ },
+ {
+  "id": "f1-2026-dutch-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 Dutch GP: Practice 1",
+  "start": "2026-08-21T10:30:00.000Z",
+  "mins": 60,
+  "where": "Zandvoort",
+  "note": "Round 12 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-dutch-grand-prix-sprintQualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Dutch GP: Sprint Qualifying",
+  "start": "2026-08-21T14:30:00.000Z",
+  "mins": 45,
+  "where": "Zandvoort",
+  "note": "Round 12 of 23",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2026-dutch-grand-prix-sprint",
+  "sport": "F1",
+  "title": "🏎️ F1 Dutch GP: Sprint",
+  "start": "2026-08-22T10:00:00.000Z",
+  "mins": 60,
+  "where": "Zandvoort",
+  "note": "Round 12 of 23",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2026-dutch-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Dutch GP: Qualifying",
+  "start": "2026-08-22T14:00:00.000Z",
+  "mins": 60,
+  "where": "Zandvoort",
+  "note": "Round 12 of 23",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2026-dutch-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 Dutch GP: RACE",
+  "start": "2026-08-23T13:00:00.000Z",
+  "mins": 120,
+  "where": "Zandvoort",
+  "note": "Round 12 of 23",
+  "alerts": "big"
+ },
+ {
+  "id": "f1-2026-italian-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 Italian GP: Practice 1",
+  "start": "2026-09-04T10:30:00.000Z",
+  "mins": 60,
+  "where": "Monza",
+  "note": "Round 13 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-italian-grand-prix-fp2",
+  "sport": "F1",
+  "title": "🏎️ F1 Italian GP: Practice 2",
+  "start": "2026-09-04T14:00:00.000Z",
+  "mins": 60,
+  "where": "Monza",
+  "note": "Round 13 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-italian-grand-prix-fp3",
+  "sport": "F1",
+  "title": "🏎️ F1 Italian GP: Practice 3",
+  "start": "2026-09-05T10:30:00.000Z",
+  "mins": 60,
+  "where": "Monza",
+  "note": "Round 13 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-italian-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Italian GP: Qualifying",
+  "start": "2026-09-05T14:00:00.000Z",
+  "mins": 60,
+  "where": "Monza",
+  "note": "Round 13 of 23",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2026-italian-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 Italian GP: RACE",
+  "start": "2026-09-06T13:00:00.000Z",
+  "mins": 120,
+  "where": "Monza",
+  "note": "Round 13 of 23",
+  "alerts": "big"
+ },
+ {
+  "id": "f1-2026-spanish-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 Spanish GP: Practice 1",
+  "start": "2026-09-11T11:30:00.000Z",
+  "mins": 60,
+  "where": "Madrid",
+  "note": "Round 14 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-spanish-grand-prix-fp2",
+  "sport": "F1",
+  "title": "🏎️ F1 Spanish GP: Practice 2",
+  "start": "2026-09-11T15:00:00.000Z",
+  "mins": 60,
+  "where": "Madrid",
+  "note": "Round 14 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-spanish-grand-prix-fp3",
+  "sport": "F1",
+  "title": "🏎️ F1 Spanish GP: Practice 3",
+  "start": "2026-09-12T10:30:00.000Z",
+  "mins": 60,
+  "where": "Madrid",
+  "note": "Round 14 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-spanish-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Spanish GP: Qualifying",
+  "start": "2026-09-12T14:00:00.000Z",
+  "mins": 60,
+  "where": "Madrid",
+  "note": "Round 14 of 23",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2026-spanish-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 Spanish GP: RACE",
+  "start": "2026-09-13T13:00:00.000Z",
+  "mins": 120,
+  "where": "Madrid",
+  "note": "Round 14 of 23",
+  "alerts": "big"
+ },
+ {
+  "id": "f1-2026-azerbaijan-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 Azerbaijan GP: Practice 1",
+  "start": "2026-09-24T08:30:00.000Z",
+  "mins": 60,
+  "where": "Baku",
+  "note": "Round 15 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-azerbaijan-grand-prix-fp2",
+  "sport": "F1",
+  "title": "🏎️ F1 Azerbaijan GP: Practice 2",
+  "start": "2026-09-24T12:00:00.000Z",
+  "mins": 60,
+  "where": "Baku",
+  "note": "Round 15 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-azerbaijan-grand-prix-fp3",
+  "sport": "F1",
+  "title": "🏎️ F1 Azerbaijan GP: Practice 3",
+  "start": "2026-09-25T08:30:00.000Z",
+  "mins": 60,
+  "where": "Baku",
+  "note": "Round 15 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-azerbaijan-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Azerbaijan GP: Qualifying",
+  "start": "2026-09-25T12:00:00.000Z",
+  "mins": 60,
+  "where": "Baku",
+  "note": "Round 15 of 23",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2026-azerbaijan-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 Azerbaijan GP: RACE",
+  "start": "2026-09-26T11:00:00.000Z",
+  "mins": 120,
+  "where": "Baku",
+  "note": "Round 15 of 23",
+  "alerts": "big"
+ },
+ {
+  "id": "f1-2026-bahrain-malaysia-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 Bahrain Grand Prix (Malaysia) GP: Practice 1",
+  "start": "2026-10-02T04:30:00.000Z",
+  "mins": 60,
+  "where": "Sepang",
+  "note": "Round 16 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-bahrain-malaysia-grand-prix-fp2",
+  "sport": "F1",
+  "title": "🏎️ F1 Bahrain Grand Prix (Malaysia) GP: Practice 2",
+  "start": "2026-10-02T08:00:00.000Z",
+  "mins": 60,
+  "where": "Sepang",
+  "note": "Round 16 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-bahrain-malaysia-grand-prix-fp3",
+  "sport": "F1",
+  "title": "🏎️ F1 Bahrain Grand Prix (Malaysia) GP: Practice 3",
+  "start": "2026-10-03T04:30:00.000Z",
+  "mins": 60,
+  "where": "Sepang",
+  "note": "Round 16 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-bahrain-malaysia-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Bahrain Grand Prix (Malaysia) GP: Qualifying",
+  "start": "2026-10-03T08:00:00.000Z",
+  "mins": 60,
+  "where": "Sepang",
+  "note": "Round 16 of 23",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2026-bahrain-malaysia-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 Bahrain Grand Prix (Malaysia) GP: RACE",
+  "start": "2026-10-04T07:00:00.000Z",
+  "mins": 120,
+  "where": "Sepang",
+  "note": "Round 16 of 23",
+  "alerts": "big"
+ },
+ {
+  "id": "f1-2026-singapore-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 Singapore GP: Practice 1",
+  "start": "2026-10-09T08:30:00.000Z",
+  "mins": 60,
+  "where": "Singapore",
+  "note": "Round 17 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-singapore-grand-prix-sprintQualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Singapore GP: Sprint Qualifying",
+  "start": "2026-10-09T12:30:00.000Z",
+  "mins": 45,
+  "where": "Singapore",
+  "note": "Round 17 of 23",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2026-singapore-grand-prix-sprint",
+  "sport": "F1",
+  "title": "🏎️ F1 Singapore GP: Sprint",
+  "start": "2026-10-10T09:00:00.000Z",
+  "mins": 60,
+  "where": "Singapore",
+  "note": "Round 17 of 23",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2026-singapore-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Singapore GP: Qualifying",
+  "start": "2026-10-10T13:00:00.000Z",
+  "mins": 60,
+  "where": "Singapore",
+  "note": "Round 17 of 23",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2026-singapore-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 Singapore GP: RACE",
+  "start": "2026-10-11T12:00:00.000Z",
+  "mins": 120,
+  "where": "Singapore",
+  "note": "Round 17 of 23",
+  "alerts": "big"
+ },
+ {
+  "id": "f1-2026-us-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 United States GP: Practice 1",
+  "start": "2026-10-23T17:30:00.000Z",
+  "mins": 60,
+  "where": "Austin",
+  "note": "Round 18 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-us-grand-prix-fp2",
+  "sport": "F1",
+  "title": "🏎️ F1 United States GP: Practice 2",
+  "start": "2026-10-23T21:00:00.000Z",
+  "mins": 60,
+  "where": "Austin",
+  "note": "Round 18 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-us-grand-prix-fp3",
+  "sport": "F1",
+  "title": "🏎️ F1 United States GP: Practice 3",
+  "start": "2026-10-24T17:30:00.000Z",
+  "mins": 60,
+  "where": "Austin",
+  "note": "Round 18 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-us-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 United States GP: Qualifying",
+  "start": "2026-10-24T21:00:00.000Z",
+  "mins": 60,
+  "where": "Austin",
+  "note": "Round 18 of 23",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2026-us-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 United States GP: RACE",
+  "start": "2026-10-25T20:00:00.000Z",
+  "mins": 120,
+  "where": "Austin",
+  "note": "Round 18 of 23",
+  "alerts": "big"
+ },
+ {
+  "id": "f1-2026-mexican-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 Mexican GP: Practice 1",
+  "start": "2026-10-30T18:30:00.000Z",
+  "mins": 60,
+  "where": "Mexico City",
+  "note": "Round 19 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-mexican-grand-prix-fp2",
+  "sport": "F1",
+  "title": "🏎️ F1 Mexican GP: Practice 2",
+  "start": "2026-10-30T22:00:00.000Z",
+  "mins": 60,
+  "where": "Mexico City",
+  "note": "Round 19 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-mexican-grand-prix-fp3",
+  "sport": "F1",
+  "title": "🏎️ F1 Mexican GP: Practice 3",
+  "start": "2026-10-31T17:30:00.000Z",
+  "mins": 60,
+  "where": "Mexico City",
+  "note": "Round 19 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-mexican-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Mexican GP: Qualifying",
+  "start": "2026-10-31T21:00:00.000Z",
+  "mins": 60,
+  "where": "Mexico City",
+  "note": "Round 19 of 23",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2026-mexican-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 Mexican GP: RACE",
+  "start": "2026-11-01T20:00:00.000Z",
+  "mins": 120,
+  "where": "Mexico City",
+  "note": "Round 19 of 23",
+  "alerts": "big"
+ },
+ {
+  "id": "f1-2026-brazilian-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 Brazilian GP: Practice 1",
+  "start": "2026-11-06T15:30:00.000Z",
+  "mins": 60,
+  "where": "Sao Paulo",
+  "note": "Round 20 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-brazilian-grand-prix-fp2",
+  "sport": "F1",
+  "title": "🏎️ F1 Brazilian GP: Practice 2",
+  "start": "2026-11-06T19:00:00.000Z",
+  "mins": 60,
+  "where": "Sao Paulo",
+  "note": "Round 20 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-brazilian-grand-prix-fp3",
+  "sport": "F1",
+  "title": "🏎️ F1 Brazilian GP: Practice 3",
+  "start": "2026-11-07T14:30:00.000Z",
+  "mins": 60,
+  "where": "Sao Paulo",
+  "note": "Round 20 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-brazilian-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Brazilian GP: Qualifying",
+  "start": "2026-11-07T18:00:00.000Z",
+  "mins": 60,
+  "where": "Sao Paulo",
+  "note": "Round 20 of 23",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2026-brazilian-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 Brazilian GP: RACE",
+  "start": "2026-11-08T17:00:00.000Z",
+  "mins": 120,
+  "where": "Sao Paulo",
+  "note": "Round 20 of 23",
+  "alerts": "big"
+ },
+ {
+  "id": "f1-2026-las-vegas-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 Las Vegas GP: Practice 1",
+  "start": "2026-11-20T00:30:00.000Z",
+  "mins": 60,
+  "where": "Las Vegas",
+  "note": "Round 21 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-las-vegas-grand-prix-fp2",
+  "sport": "F1",
+  "title": "🏎️ F1 Las Vegas GP: Practice 2",
+  "start": "2026-11-20T04:00:00.000Z",
+  "mins": 60,
+  "where": "Las Vegas",
+  "note": "Round 21 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-las-vegas-grand-prix-fp3",
+  "sport": "F1",
+  "title": "🏎️ F1 Las Vegas GP: Practice 3",
+  "start": "2026-11-21T00:30:00.000Z",
+  "mins": 60,
+  "where": "Las Vegas",
+  "note": "Round 21 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-las-vegas-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Las Vegas GP: Qualifying",
+  "start": "2026-11-21T04:00:00.000Z",
+  "mins": 60,
+  "where": "Las Vegas",
+  "note": "Round 21 of 23",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2026-las-vegas-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 Las Vegas GP: RACE",
+  "start": "2026-11-22T04:00:00.000Z",
+  "mins": 120,
+  "where": "Las Vegas",
+  "note": "Round 21 of 23",
+  "alerts": "big"
+ },
+ {
+  "id": "f1-2026-qatar-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 Qatar GP: Practice 1",
+  "start": "2026-11-27T13:30:00.000Z",
+  "mins": 60,
+  "where": "Doha",
+  "note": "Round 22 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-qatar-grand-prix-fp2",
+  "sport": "F1",
+  "title": "🏎️ F1 Qatar GP: Practice 2",
+  "start": "2026-11-27T17:00:00.000Z",
+  "mins": 60,
+  "where": "Doha",
+  "note": "Round 22 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-qatar-grand-prix-fp3",
+  "sport": "F1",
+  "title": "🏎️ F1 Qatar GP: Practice 3",
+  "start": "2026-11-28T14:30:00.000Z",
+  "mins": 60,
+  "where": "Doha",
+  "note": "Round 22 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-qatar-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Qatar GP: Qualifying",
+  "start": "2026-11-28T18:00:00.000Z",
+  "mins": 60,
+  "where": "Doha",
+  "note": "Round 22 of 23",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2026-qatar-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 Qatar GP: RACE",
+  "start": "2026-11-29T16:00:00.000Z",
+  "mins": 120,
+  "where": "Doha",
+  "note": "Round 22 of 23",
+  "alerts": "big"
+ },
+ {
+  "id": "f1-2026-abu-dhabi-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 Abu Dhabi GP: Practice 1",
+  "start": "2026-12-04T09:30:00.000Z",
+  "mins": 60,
+  "where": "Yas Marina",
+  "note": "Round 23 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-abu-dhabi-grand-prix-fp2",
+  "sport": "F1",
+  "title": "🏎️ F1 Abu Dhabi GP: Practice 2",
+  "start": "2026-12-04T13:00:00.000Z",
+  "mins": 60,
+  "where": "Yas Marina",
+  "note": "Round 23 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-abu-dhabi-grand-prix-fp3",
+  "sport": "F1",
+  "title": "🏎️ F1 Abu Dhabi GP: Practice 3",
+  "start": "2026-12-05T10:30:00.000Z",
+  "mins": 60,
+  "where": "Yas Marina",
+  "note": "Round 23 of 23",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2026-abu-dhabi-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Abu Dhabi GP: Qualifying",
+  "start": "2026-12-05T14:00:00.000Z",
+  "mins": 60,
+  "where": "Yas Marina",
+  "note": "Round 23 of 23",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2026-abu-dhabi-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 Abu Dhabi GP: RACE",
+  "start": "2026-12-06T13:00:00.000Z",
+  "mins": 120,
+  "where": "Yas Marina",
+  "note": "Round 23 of 23",
+  "alerts": "big"
+ },
+ {
+  "id": "f1-2027-bahrain-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 Bahrain GP: Practice 1",
+  "start": "2027-03-12T11:30:00.000Z",
+  "mins": 60,
+  "where": "Sakhir",
+  "note": "Round 1 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-bahrain-grand-prix-sprintQualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Bahrain GP: Sprint Qualifying",
+  "start": "2027-03-12T15:30:00.000Z",
+  "mins": 45,
+  "where": "Sakhir",
+  "note": "Round 1 of 24",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2027-bahrain-grand-prix-sprint",
+  "sport": "F1",
+  "title": "🏎️ F1 Bahrain GP: Sprint",
+  "start": "2027-03-13T12:00:00.000Z",
+  "mins": 60,
+  "where": "Sakhir",
+  "note": "Round 1 of 24",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2027-bahrain-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Bahrain GP: Qualifying",
+  "start": "2027-03-13T16:00:00.000Z",
+  "mins": 60,
+  "where": "Sakhir",
+  "note": "Round 1 of 24",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2027-bahrain-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 Bahrain GP: RACE",
+  "start": "2027-03-14T15:00:00.000Z",
+  "mins": 120,
+  "where": "Sakhir",
+  "note": "Round 1 of 24",
+  "alerts": "big"
+ },
+ {
+  "id": "f1-2027-saudi-arabia-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 Saudi Arabian GP: Practice 1",
+  "start": "2027-03-19T13:30:00.000Z",
+  "mins": 60,
+  "where": "Jeddah",
+  "note": "Round 2 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-saudi-arabia-grand-prix-fp2",
+  "sport": "F1",
+  "title": "🏎️ F1 Saudi Arabian GP: Practice 2",
+  "start": "2027-03-19T17:00:00.000Z",
+  "mins": 60,
+  "where": "Jeddah",
+  "note": "Round 2 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-saudi-arabia-grand-prix-fp3",
+  "sport": "F1",
+  "title": "🏎️ F1 Saudi Arabian GP: Practice 3",
+  "start": "2027-03-20T13:30:00.000Z",
+  "mins": 60,
+  "where": "Jeddah",
+  "note": "Round 2 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-saudi-arabia-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Saudi Arabian GP: Qualifying",
+  "start": "2027-03-20T17:00:00.000Z",
+  "mins": 60,
+  "where": "Jeddah",
+  "note": "Round 2 of 24",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2027-saudi-arabia-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 Saudi Arabian GP: RACE",
+  "start": "2027-03-21T18:00:00.000Z",
+  "mins": 120,
+  "where": "Jeddah",
+  "note": "Round 2 of 24",
+  "alerts": "big"
+ },
+ {
+  "id": "f1-2027-australian-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 Australian GP: Practice 1",
+  "start": "2027-04-02T01:30:00.000Z",
+  "mins": 60,
+  "where": "Melbourne",
+  "note": "Round 3 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-australian-grand-prix-sprintQualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Australian GP: Sprint Qualifying",
+  "start": "2027-04-02T05:30:00.000Z",
+  "mins": 45,
+  "where": "Melbourne",
+  "note": "Round 3 of 24",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2027-australian-grand-prix-sprint",
+  "sport": "F1",
+  "title": "🏎️ F1 Australian GP: Sprint",
+  "start": "2027-04-03T01:00:00.000Z",
+  "mins": 60,
+  "where": "Melbourne",
+  "note": "Round 3 of 24",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2027-australian-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Australian GP: Qualifying",
+  "start": "2027-04-03T05:00:00.000Z",
+  "mins": 60,
+  "where": "Melbourne",
+  "note": "Round 3 of 24",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2027-australian-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 Australian GP: RACE",
+  "start": "2027-04-04T05:00:00.000Z",
+  "mins": 120,
+  "where": "Melbourne",
+  "note": "Round 3 of 24",
+  "alerts": "big"
+ },
+ {
+  "id": "f1-2027-japanese-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 Japanese GP: Practice 1",
+  "start": "2027-04-09T02:30:00.000Z",
+  "mins": 60,
+  "where": "Suzuka",
+  "note": "Round 4 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-japanese-grand-prix-sprintQualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Japanese GP: Sprint Qualifying",
+  "start": "2027-04-09T06:30:00.000Z",
+  "mins": 45,
+  "where": "Suzuka",
+  "note": "Round 4 of 24",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2027-japanese-grand-prix-sprint",
+  "sport": "F1",
+  "title": "🏎️ F1 Japanese GP: Sprint",
+  "start": "2027-04-10T02:00:00.000Z",
+  "mins": 60,
+  "where": "Suzuka",
+  "note": "Round 4 of 24",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2027-japanese-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Japanese GP: Qualifying",
+  "start": "2027-04-10T06:00:00.000Z",
+  "mins": 60,
+  "where": "Suzuka",
+  "note": "Round 4 of 24",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2027-japanese-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 Japanese GP: RACE",
+  "start": "2027-04-11T06:00:00.000Z",
+  "mins": 120,
+  "where": "Suzuka",
+  "note": "Round 4 of 24",
+  "alerts": "big"
+ },
+ {
+  "id": "f1-2027-chinese-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 Chinese GP: Practice 1",
+  "start": "2027-04-16T04:30:00.000Z",
+  "mins": 60,
+  "where": "Shanghai",
+  "note": "Round 5 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-chinese-grand-prix-fp2",
+  "sport": "F1",
+  "title": "🏎️ F1 Chinese GP: Practice 2",
+  "start": "2027-04-16T08:00:00.000Z",
+  "mins": 60,
+  "where": "Shanghai",
+  "note": "Round 5 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-chinese-grand-prix-fp3",
+  "sport": "F1",
+  "title": "🏎️ F1 Chinese GP: Practice 3",
+  "start": "2027-04-17T04:30:00.000Z",
+  "mins": 60,
+  "where": "Shanghai",
+  "note": "Round 5 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-chinese-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Chinese GP: Qualifying",
+  "start": "2027-04-17T08:00:00.000Z",
+  "mins": 60,
+  "where": "Shanghai",
+  "note": "Round 5 of 24",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2027-chinese-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 Chinese GP: RACE",
+  "start": "2027-04-18T07:00:00.000Z",
+  "mins": 120,
+  "where": "Shanghai",
+  "note": "Round 5 of 24",
+  "alerts": "big"
+ },
+ {
+  "id": "f1-2027-miami-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 Miami GP: Practice 1",
+  "start": "2027-04-30T16:30:00.000Z",
+  "mins": 60,
+  "where": "Miami",
+  "note": "Round 6 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-miami-grand-prix-fp2",
+  "sport": "F1",
+  "title": "🏎️ F1 Miami GP: Practice 2",
+  "start": "2027-04-30T20:00:00.000Z",
+  "mins": 60,
+  "where": "Miami",
+  "note": "Round 6 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-miami-grand-prix-fp3",
+  "sport": "F1",
+  "title": "🏎️ F1 Miami GP: Practice 3",
+  "start": "2027-05-01T16:30:00.000Z",
+  "mins": 60,
+  "where": "Miami",
+  "note": "Round 6 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-miami-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Miami GP: Qualifying",
+  "start": "2027-05-01T20:00:00.000Z",
+  "mins": 60,
+  "where": "Miami",
+  "note": "Round 6 of 24",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2027-miami-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 Miami GP: RACE",
+  "start": "2027-05-02T20:00:00.000Z",
+  "mins": 120,
+  "where": "Miami",
+  "note": "Round 6 of 24",
+  "alerts": "big"
+ },
+ {
+  "id": "f1-2027-canadian-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 Canadian GP: Practice 1",
+  "start": "2027-05-21T16:30:00.000Z",
+  "mins": 60,
+  "where": "Montreal",
+  "note": "Round 7 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-canadian-grand-prix-sprintQualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Canadian GP: Sprint Qualifying",
+  "start": "2027-05-21T20:30:00.000Z",
+  "mins": 45,
+  "where": "Montreal",
+  "note": "Round 7 of 24",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2027-canadian-grand-prix-sprint",
+  "sport": "F1",
+  "title": "🏎️ F1 Canadian GP: Sprint",
+  "start": "2027-05-22T16:00:00.000Z",
+  "mins": 60,
+  "where": "Montreal",
+  "note": "Round 7 of 24",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2027-canadian-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Canadian GP: Qualifying",
+  "start": "2027-05-22T20:00:00.000Z",
+  "mins": 60,
+  "where": "Montreal",
+  "note": "Round 7 of 24",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2027-canadian-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 Canadian GP: RACE",
+  "start": "2027-05-23T19:00:00.000Z",
+  "mins": 120,
+  "where": "Montreal",
+  "note": "Round 7 of 24",
+  "alerts": "big"
+ },
+ {
+  "id": "f1-2027-monaco-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 Monaco GP: Practice 1",
+  "start": "2027-06-04T10:30:00.000Z",
+  "mins": 60,
+  "where": "Monte Carlo",
+  "note": "Round 8 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-monaco-grand-prix-sprintQualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Monaco GP: Sprint Qualifying",
+  "start": "2027-06-04T14:30:00.000Z",
+  "mins": 45,
+  "where": "Monte Carlo",
+  "note": "Round 8 of 24",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2027-monaco-grand-prix-sprint",
+  "sport": "F1",
+  "title": "🏎️ F1 Monaco GP: Sprint",
+  "start": "2027-06-05T10:00:00.000Z",
+  "mins": 60,
+  "where": "Monte Carlo",
+  "note": "Round 8 of 24",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2027-monaco-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Monaco GP: Qualifying",
+  "start": "2027-06-05T14:00:00.000Z",
+  "mins": 60,
+  "where": "Monte Carlo",
+  "note": "Round 8 of 24",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2027-monaco-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 Monaco GP: RACE",
+  "start": "2027-06-06T13:00:00.000Z",
+  "mins": 120,
+  "where": "Monte Carlo",
+  "note": "Round 8 of 24",
+  "alerts": "big"
+ },
+ {
+  "id": "f1-2027-portuguese-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 Portuguese GP: Practice 1",
+  "start": "2027-06-18T12:30:00.000Z",
+  "mins": 60,
+  "where": "Portimao",
+  "note": "Round 9 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-portuguese-grand-prix-fp2",
+  "sport": "F1",
+  "title": "🏎️ F1 Portuguese GP: Practice 2",
+  "start": "2027-06-18T16:00:00.000Z",
+  "mins": 60,
+  "where": "Portimao",
+  "note": "Round 9 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-portuguese-grand-prix-fp3",
+  "sport": "F1",
+  "title": "🏎️ F1 Portuguese GP: Practice 3",
+  "start": "2027-06-19T11:30:00.000Z",
+  "mins": 60,
+  "where": "Portimao",
+  "note": "Round 9 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-portuguese-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Portuguese GP: Qualifying",
+  "start": "2027-06-19T15:00:00.000Z",
+  "mins": 60,
+  "where": "Portimao",
+  "note": "Round 9 of 24",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2027-portuguese-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 Portuguese GP: RACE",
+  "start": "2027-06-20T14:00:00.000Z",
+  "mins": 120,
+  "where": "Portimao",
+  "note": "Round 9 of 24",
+  "alerts": "big"
+ },
+ {
+  "id": "f1-2027-british-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 British GP: Practice 1",
+  "start": "2027-07-02T11:30:00.000Z",
+  "mins": 60,
+  "where": "Silverstone",
+  "note": "Round 10 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-british-grand-prix-sprintQualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 British GP: Sprint Qualifying",
+  "start": "2027-07-02T15:30:00.000Z",
+  "mins": 45,
+  "where": "Silverstone",
+  "note": "Round 10 of 24",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2027-british-grand-prix-sprint",
+  "sport": "F1",
+  "title": "🏎️ F1 British GP: Sprint",
+  "start": "2027-07-03T11:00:00.000Z",
+  "mins": 60,
+  "where": "Silverstone",
+  "note": "Round 10 of 24",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2027-british-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 British GP: Qualifying",
+  "start": "2027-07-03T15:00:00.000Z",
+  "mins": 60,
+  "where": "Silverstone",
+  "note": "Round 10 of 24",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2027-british-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 British GP: RACE",
+  "start": "2027-07-04T14:00:00.000Z",
+  "mins": 120,
+  "where": "Silverstone",
+  "note": "Round 10 of 24",
+  "alerts": "big"
+ },
+ {
+  "id": "f1-2027-austrian-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 Austrian GP: Practice 1",
+  "start": "2027-07-09T11:30:00.000Z",
+  "mins": 60,
+  "where": "Spielberg",
+  "note": "Round 11 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-austrian-grand-prix-fp2",
+  "sport": "F1",
+  "title": "🏎️ F1 Austrian GP: Practice 2",
+  "start": "2027-07-09T15:00:00.000Z",
+  "mins": 60,
+  "where": "Spielberg",
+  "note": "Round 11 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-austrian-grand-prix-fp3",
+  "sport": "F1",
+  "title": "🏎️ F1 Austrian GP: Practice 3",
+  "start": "2027-07-10T10:30:00.000Z",
+  "mins": 60,
+  "where": "Spielberg",
+  "note": "Round 11 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-austrian-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Austrian GP: Qualifying",
+  "start": "2027-07-10T14:00:00.000Z",
+  "mins": 60,
+  "where": "Spielberg",
+  "note": "Round 11 of 24",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2027-austrian-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 Austrian GP: RACE",
+  "start": "2027-07-11T13:00:00.000Z",
+  "mins": 120,
+  "where": "Spielberg",
+  "note": "Round 11 of 24",
+  "alerts": "big"
+ },
+ {
+  "id": "f1-2027-belgian-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 Belgian GP: Practice 1",
+  "start": "2027-07-23T11:30:00.000Z",
+  "mins": 60,
+  "where": "Spa-Francorchamps",
+  "note": "Round 12 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-belgian-grand-prix-fp2",
+  "sport": "F1",
+  "title": "🏎️ F1 Belgian GP: Practice 2",
+  "start": "2027-07-23T15:00:00.000Z",
+  "mins": 60,
+  "where": "Spa-Francorchamps",
+  "note": "Round 12 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-belgian-grand-prix-fp3",
+  "sport": "F1",
+  "title": "🏎️ F1 Belgian GP: Practice 3",
+  "start": "2027-07-24T10:30:00.000Z",
+  "mins": 60,
+  "where": "Spa-Francorchamps",
+  "note": "Round 12 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-belgian-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Belgian GP: Qualifying",
+  "start": "2027-07-24T14:00:00.000Z",
+  "mins": 60,
+  "where": "Spa-Francorchamps",
+  "note": "Round 12 of 24",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2027-belgian-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 Belgian GP: RACE",
+  "start": "2027-07-25T13:00:00.000Z",
+  "mins": 120,
+  "where": "Spa-Francorchamps",
+  "note": "Round 12 of 24",
+  "alerts": "big"
+ },
+ {
+  "id": "f1-2027-hungarian-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 Hungarian GP: Practice 1",
+  "start": "2027-07-30T11:30:00.000Z",
+  "mins": 60,
+  "where": "Budapest",
+  "note": "Round 13 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-hungarian-grand-prix-fp2",
+  "sport": "F1",
+  "title": "🏎️ F1 Hungarian GP: Practice 2",
+  "start": "2027-07-30T15:00:00.000Z",
+  "mins": 60,
+  "where": "Budapest",
+  "note": "Round 13 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-hungarian-grand-prix-fp3",
+  "sport": "F1",
+  "title": "🏎️ F1 Hungarian GP: Practice 3",
+  "start": "2027-07-31T10:30:00.000Z",
+  "mins": 60,
+  "where": "Budapest",
+  "note": "Round 13 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-hungarian-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Hungarian GP: Qualifying",
+  "start": "2027-07-31T14:00:00.000Z",
+  "mins": 60,
+  "where": "Budapest",
+  "note": "Round 13 of 24",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2027-hungarian-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 Hungarian GP: RACE",
+  "start": "2027-08-01T13:00:00.000Z",
+  "mins": 120,
+  "where": "Budapest",
+  "note": "Round 13 of 24",
+  "alerts": "big"
+ },
+ {
+  "id": "f1-2027-italian-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 Italian GP: Practice 1",
+  "start": "2027-09-03T10:30:00.000Z",
+  "mins": 60,
+  "where": "Monza",
+  "note": "Round 14 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-italian-grand-prix-sprintQualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Italian GP: Sprint Qualifying",
+  "start": "2027-09-03T14:30:00.000Z",
+  "mins": 45,
+  "where": "Monza",
+  "note": "Round 14 of 24",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2027-italian-grand-prix-sprint",
+  "sport": "F1",
+  "title": "🏎️ F1 Italian GP: Sprint",
+  "start": "2027-09-04T10:00:00.000Z",
+  "mins": 60,
+  "where": "Monza",
+  "note": "Round 14 of 24",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2027-italian-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Italian GP: Qualifying",
+  "start": "2027-09-04T14:00:00.000Z",
+  "mins": 60,
+  "where": "Monza",
+  "note": "Round 14 of 24",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2027-italian-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 Italian GP: RACE",
+  "start": "2027-09-05T13:00:00.000Z",
+  "mins": 120,
+  "where": "Monza",
+  "note": "Round 14 of 24",
+  "alerts": "big"
+ },
+ {
+  "id": "f1-2027-spanish-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 Spanish GP: Practice 1",
+  "start": "2027-09-10T11:30:00.000Z",
+  "mins": 60,
+  "where": "Madrid",
+  "note": "Round 15 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-spanish-grand-prix-fp2",
+  "sport": "F1",
+  "title": "🏎️ F1 Spanish GP: Practice 2",
+  "start": "2027-09-10T15:00:00.000Z",
+  "mins": 60,
+  "where": "Madrid",
+  "note": "Round 15 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-spanish-grand-prix-fp3",
+  "sport": "F1",
+  "title": "🏎️ F1 Spanish GP: Practice 3",
+  "start": "2027-09-11T10:30:00.000Z",
+  "mins": 60,
+  "where": "Madrid",
+  "note": "Round 15 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-spanish-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Spanish GP: Qualifying",
+  "start": "2027-09-11T14:00:00.000Z",
+  "mins": 60,
+  "where": "Madrid",
+  "note": "Round 15 of 24",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2027-spanish-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 Spanish GP: RACE",
+  "start": "2027-09-12T13:00:00.000Z",
+  "mins": 120,
+  "where": "Madrid",
+  "note": "Round 15 of 24",
+  "alerts": "big"
+ },
+ {
+  "id": "f1-2027-azerbaijan-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 Azerbaijan GP: Practice 1",
+  "start": "2027-09-24T08:30:00.000Z",
+  "mins": 60,
+  "where": "Baku",
+  "note": "Round 16 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-azerbaijan-grand-prix-fp2",
+  "sport": "F1",
+  "title": "🏎️ F1 Azerbaijan GP: Practice 2",
+  "start": "2027-09-24T12:00:00.000Z",
+  "mins": 60,
+  "where": "Baku",
+  "note": "Round 16 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-azerbaijan-grand-prix-fp3",
+  "sport": "F1",
+  "title": "🏎️ F1 Azerbaijan GP: Practice 3",
+  "start": "2027-09-25T08:30:00.000Z",
+  "mins": 60,
+  "where": "Baku",
+  "note": "Round 16 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-azerbaijan-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Azerbaijan GP: Qualifying",
+  "start": "2027-09-25T12:00:00.000Z",
+  "mins": 60,
+  "where": "Baku",
+  "note": "Round 16 of 24",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2027-azerbaijan-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 Azerbaijan GP: RACE",
+  "start": "2027-09-26T11:00:00.000Z",
+  "mins": 120,
+  "where": "Baku",
+  "note": "Round 16 of 24",
+  "alerts": "big"
+ },
+ {
+  "id": "f1-2027-turkish-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 Turkish GP: Practice 1",
+  "start": "2027-10-01T10:30:00.000Z",
+  "mins": 60,
+  "where": "Istanbul",
+  "note": "Round 17 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-turkish-grand-prix-fp2",
+  "sport": "F1",
+  "title": "🏎️ F1 Turkish GP: Practice 2",
+  "start": "2027-10-01T14:00:00.000Z",
+  "mins": 60,
+  "where": "Istanbul",
+  "note": "Round 17 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-turkish-grand-prix-fp3",
+  "sport": "F1",
+  "title": "🏎️ F1 Turkish GP: Practice 3",
+  "start": "2027-10-02T09:30:00.000Z",
+  "mins": 60,
+  "where": "Istanbul",
+  "note": "Round 17 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-turkish-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Turkish GP: Qualifying",
+  "start": "2027-10-02T13:00:00.000Z",
+  "mins": 60,
+  "where": "Istanbul",
+  "note": "Round 17 of 24",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2027-turkish-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 Turkish GP: RACE",
+  "start": "2027-10-03T12:00:00.000Z",
+  "mins": 120,
+  "where": "Istanbul",
+  "note": "Round 17 of 24",
+  "alerts": "big"
+ },
+ {
+  "id": "f1-2027-singapore-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 Singapore GP: Practice 1",
+  "start": "2027-10-08T09:30:00.000Z",
+  "mins": 60,
+  "where": "Singapore",
+  "note": "Round 18 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-singapore-grand-prix-fp2",
+  "sport": "F1",
+  "title": "🏎️ F1 Singapore GP: Practice 2",
+  "start": "2027-10-08T13:00:00.000Z",
+  "mins": 60,
+  "where": "Singapore",
+  "note": "Round 18 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-singapore-grand-prix-fp3",
+  "sport": "F1",
+  "title": "🏎️ F1 Singapore GP: Practice 3",
+  "start": "2027-10-09T09:30:00.000Z",
+  "mins": 60,
+  "where": "Singapore",
+  "note": "Round 18 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-singapore-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Singapore GP: Qualifying",
+  "start": "2027-10-09T13:00:00.000Z",
+  "mins": 60,
+  "where": "Singapore",
+  "note": "Round 18 of 24",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2027-singapore-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 Singapore GP: RACE",
+  "start": "2027-10-10T12:00:00.000Z",
+  "mins": 120,
+  "where": "Singapore",
+  "note": "Round 18 of 24",
+  "alerts": "big"
+ },
+ {
+  "id": "f1-2027-us-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 United States GP: Practice 1",
+  "start": "2027-10-22T17:30:00.000Z",
+  "mins": 60,
+  "where": "Austin",
+  "note": "Round 19 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-us-grand-prix-fp2",
+  "sport": "F1",
+  "title": "🏎️ F1 United States GP: Practice 2",
+  "start": "2027-10-22T21:00:00.000Z",
+  "mins": 60,
+  "where": "Austin",
+  "note": "Round 19 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-us-grand-prix-fp3",
+  "sport": "F1",
+  "title": "🏎️ F1 United States GP: Practice 3",
+  "start": "2027-10-23T17:30:00.000Z",
+  "mins": 60,
+  "where": "Austin",
+  "note": "Round 19 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-us-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 United States GP: Qualifying",
+  "start": "2027-10-23T21:00:00.000Z",
+  "mins": 60,
+  "where": "Austin",
+  "note": "Round 19 of 24",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2027-us-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 United States GP: RACE",
+  "start": "2027-10-24T20:00:00.000Z",
+  "mins": 120,
+  "where": "Austin",
+  "note": "Round 19 of 24",
+  "alerts": "big"
+ },
+ {
+  "id": "f1-2027-mexican-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 Mexican GP: Practice 1",
+  "start": "2027-10-29T18:30:00.000Z",
+  "mins": 60,
+  "where": "Mexico City",
+  "note": "Round 20 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-mexican-grand-prix-fp2",
+  "sport": "F1",
+  "title": "🏎️ F1 Mexican GP: Practice 2",
+  "start": "2027-10-29T22:00:00.000Z",
+  "mins": 60,
+  "where": "Mexico City",
+  "note": "Round 20 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-mexican-grand-prix-fp3",
+  "sport": "F1",
+  "title": "🏎️ F1 Mexican GP: Practice 3",
+  "start": "2027-10-30T17:30:00.000Z",
+  "mins": 60,
+  "where": "Mexico City",
+  "note": "Round 20 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-mexican-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Mexican GP: Qualifying",
+  "start": "2027-10-30T21:00:00.000Z",
+  "mins": 60,
+  "where": "Mexico City",
+  "note": "Round 20 of 24",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2027-mexican-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 Mexican GP: RACE",
+  "start": "2027-10-31T20:00:00.000Z",
+  "mins": 120,
+  "where": "Mexico City",
+  "note": "Round 20 of 24",
+  "alerts": "big"
+ },
+ {
+  "id": "f1-2027-brazilian-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 Brazilian GP: Practice 1",
+  "start": "2027-11-05T14:30:00.000Z",
+  "mins": 60,
+  "where": "Sao Paulo",
+  "note": "Round 21 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-brazilian-grand-prix-sprintQualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Brazilian GP: Sprint Qualifying",
+  "start": "2027-11-05T18:30:00.000Z",
+  "mins": 45,
+  "where": "Sao Paulo",
+  "note": "Round 21 of 24",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2027-brazilian-grand-prix-sprint",
+  "sport": "F1",
+  "title": "🏎️ F1 Brazilian GP: Sprint",
+  "start": "2027-11-06T14:00:00.000Z",
+  "mins": 60,
+  "where": "Sao Paulo",
+  "note": "Round 21 of 24",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2027-brazilian-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Brazilian GP: Qualifying",
+  "start": "2027-11-06T18:00:00.000Z",
+  "mins": 60,
+  "where": "Sao Paulo",
+  "note": "Round 21 of 24",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2027-brazilian-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 Brazilian GP: RACE",
+  "start": "2027-11-07T17:00:00.000Z",
+  "mins": 120,
+  "where": "Sao Paulo",
+  "note": "Round 21 of 24",
+  "alerts": "big"
+ },
+ {
+  "id": "f1-2027-las-vegas-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 Las Vegas GP: Practice 1",
+  "start": "2027-11-19T00:30:00.000Z",
+  "mins": 60,
+  "where": "Las Vegas",
+  "note": "Round 22 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-las-vegas-grand-prix-fp2",
+  "sport": "F1",
+  "title": "🏎️ F1 Las Vegas GP: Practice 2",
+  "start": "2027-11-19T04:00:00.000Z",
+  "mins": 60,
+  "where": "Las Vegas",
+  "note": "Round 22 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-las-vegas-grand-prix-fp3",
+  "sport": "F1",
+  "title": "🏎️ F1 Las Vegas GP: Practice 3",
+  "start": "2027-11-20T00:30:00.000Z",
+  "mins": 60,
+  "where": "Las Vegas",
+  "note": "Round 22 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-las-vegas-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Las Vegas GP: Qualifying",
+  "start": "2027-11-20T04:00:00.000Z",
+  "mins": 60,
+  "where": "Las Vegas",
+  "note": "Round 22 of 24",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2027-las-vegas-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 Las Vegas GP: RACE",
+  "start": "2027-11-21T04:00:00.000Z",
+  "mins": 120,
+  "where": "Las Vegas",
+  "note": "Round 22 of 24",
+  "alerts": "big"
+ },
+ {
+  "id": "f1-2027-qatar-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 Qatar GP: Practice 1",
+  "start": "2027-12-03T13:30:00.000Z",
+  "mins": 60,
+  "where": "Doha",
+  "note": "Round 23 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-qatar-grand-prix-sprintQualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Qatar GP: Sprint Qualifying",
+  "start": "2027-12-03T17:30:00.000Z",
+  "mins": 45,
+  "where": "Doha",
+  "note": "Round 23 of 24",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2027-qatar-grand-prix-sprint",
+  "sport": "F1",
+  "title": "🏎️ F1 Qatar GP: Sprint",
+  "start": "2027-12-04T14:00:00.000Z",
+  "mins": 60,
+  "where": "Doha",
+  "note": "Round 23 of 24",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2027-qatar-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Qatar GP: Qualifying",
+  "start": "2027-12-04T18:00:00.000Z",
+  "mins": 60,
+  "where": "Doha",
+  "note": "Round 23 of 24",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2027-qatar-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 Qatar GP: RACE",
+  "start": "2027-12-05T16:00:00.000Z",
+  "mins": 120,
+  "where": "Doha",
+  "note": "Round 23 of 24",
+  "alerts": "big"
+ },
+ {
+  "id": "f1-2027-abu-dhabi-grand-prix-fp1",
+  "sport": "F1",
+  "title": "🏎️ F1 Abu Dhabi GP: Practice 1",
+  "start": "2027-12-10T09:30:00.000Z",
+  "mins": 60,
+  "where": "Yas Marina",
+  "note": "Round 24 of 24",
+  "alerts": "practice"
+ },
+ {
+  "id": "f1-2027-abu-dhabi-grand-prix-sprintQualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Abu Dhabi GP: Sprint Qualifying",
+  "start": "2027-12-10T13:30:00.000Z",
+  "mins": 45,
+  "where": "Yas Marina",
+  "note": "Round 24 of 24",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2027-abu-dhabi-grand-prix-sprint",
+  "sport": "F1",
+  "title": "🏎️ F1 Abu Dhabi GP: Sprint",
+  "start": "2027-12-11T10:00:00.000Z",
+  "mins": 60,
+  "where": "Yas Marina",
+  "note": "Round 24 of 24",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2027-abu-dhabi-grand-prix-qualifying",
+  "sport": "F1",
+  "title": "🏎️ F1 Abu Dhabi GP: Qualifying",
+  "start": "2027-12-11T14:00:00.000Z",
+  "mins": 60,
+  "where": "Yas Marina",
+  "note": "Round 24 of 24",
+  "alerts": "session"
+ },
+ {
+  "id": "f1-2027-abu-dhabi-grand-prix-gp",
+  "sport": "F1",
+  "title": "🏎️ F1 Abu Dhabi GP: RACE",
+  "start": "2027-12-12T13:00:00.000Z",
+  "mins": 120,
+  "where": "Yas Marina",
+  "note": "Round 24 of 24",
+  "alerts": "big"
+ }
+]

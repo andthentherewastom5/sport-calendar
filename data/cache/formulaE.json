@@ -1,0 +1,212 @@
+[
+ {
+  "id": "fe-s13-r1",
+  "sport": "Formula E",
+  "title": "⚡ Formula E Mexico City E-Prix",
+  "start": "2027-01-16T21:05:00Z",
+  "mins": 75,
+  "where": "Autódromo Hermanos Rodríguez",
+  "note": "Round 1",
+  "alerts": "big"
+ },
+ {
+  "id": "fe-s13-r2",
+  "sport": "Formula E",
+  "title": "⚡ Formula E Austin E-Prix – time TBC",
+  "start": "2027-02-06",
+  "mins": 75,
+  "where": "Circuit of the Americas",
+  "note": "Round 2\nStart time not published yet.",
+  "alerts": "allDay"
+ },
+ {
+  "id": "fe-s13-r3",
+  "sport": "Formula E",
+  "title": "⚡ Formula E Miami E-Prix – time TBC",
+  "start": "2027-02-20",
+  "mins": 75,
+  "where": "Miami International Autodrome",
+  "note": "Round 3\nStart time not published yet.",
+  "alerts": "allDay"
+ },
+ {
+  "id": "fe-s13-r4",
+  "sport": "Formula E",
+  "title": "⚡ Formula E São Paulo E-Prix – time TBC",
+  "start": "2027-03-13",
+  "mins": 75,
+  "where": "São Paulo Street Circuit",
+  "note": "Round 4\nStart time not published yet.",
+  "alerts": "allDay"
+ },
+ {
+  "id": "fe-s13-r5",
+  "sport": "Formula E",
+  "title": "⚡ Formula E Sanya E-Prix – time TBC",
+  "start": "2027-04-03",
+  "mins": 75,
+  "where": "Sanya Street Circuit",
+  "note": "Round 5\nStart time not published yet. Likely to be early morning, UK time.",
+  "alerts": "allDay"
+ },
+ {
+  "id": "fe-s13-r6",
+  "sport": "Formula E",
+  "title": "⚡ Formula E Jeddah E-Prix – time TBC",
+  "start": "2027-04-16",
+  "mins": 75,
+  "where": "Jeddah Corniche Circuit",
+  "note": "Round 6\nStart time not published yet.",
+  "alerts": "allDay"
+ },
+ {
+  "id": "fe-s13-r7",
+  "sport": "Formula E",
+  "title": "⚡ Formula E Jeddah E-Prix – time TBC",
+  "start": "2027-04-17",
+  "mins": 75,
+  "where": "Jeddah Corniche Circuit",
+  "note": "Round 7\nStart time not published yet.",
+  "alerts": "allDay"
+ },
+ {
+  "id": "fe-s13-r8",
+  "sport": "Formula E",
+  "title": "⚡ Formula E Monaco E-Prix – time TBC",
+  "start": "2027-05-01",
+  "mins": 75,
+  "where": "Circuit de Monaco",
+  "note": "Round 8\nStart time not published yet.",
+  "alerts": "allDay"
+ },
+ {
+  "id": "fe-s13-r9",
+  "sport": "Formula E",
+  "title": "⚡ Formula E Monaco E-Prix – time TBC",
+  "start": "2027-05-02",
+  "mins": 75,
+  "where": "Circuit de Monaco",
+  "note": "Round 9\nStart time not published yet.",
+  "alerts": "allDay"
+ },
+ {
+  "id": "fe-s13-r10",
+  "sport": "Formula E",
+  "title": "⚡ Formula E Berlin E-Prix – time TBC",
+  "start": "2027-05-08",
+  "mins": 75,
+  "where": "Tempelhof Airport Street Circuit",
+  "note": "Round 10\nStart time not published yet.",
+  "alerts": "allDay"
+ },
+ {
+  "id": "fe-s13-r11",
+  "sport": "Formula E",
+  "title": "⚡ Formula E Berlin E-Prix – time TBC",
+  "start": "2027-05-09",
+  "mins": 75,
+  "where": "Tempelhof Airport Street Circuit",
+  "note": "Round 11\nStart time not published yet.",
+  "alerts": "allDay"
+ },
+ {
+  "id": "fe-s13-r12",
+  "sport": "Formula E",
+  "title": "⚡ Formula E British E-Prix – time TBC",
+  "start": "2027-05-29",
+  "mins": 75,
+  "where": "Brands Hatch",
+  "note": "Round 12\nStart time not published yet.",
+  "alerts": "allDay"
+ },
+ {
+  "id": "fe-s13-r13",
+  "sport": "Formula E",
+  "title": "⚡ Formula E British E-Prix – time TBC",
+  "start": "2027-05-30",
+  "mins": 75,
+  "where": "Brands Hatch",
+  "note": "Round 13\nStart time not published yet.",
+  "alerts": "allDay"
+ },
+ {
+  "id": "fe-s13-r14",
+  "sport": "Formula E",
+  "title": "⚡ Formula E Dutch E-Prix – time TBC",
+  "start": "2027-06-18",
+  "mins": 75,
+  "where": "Circuit Zandvoort",
+  "note": "Round 14\nStart time not published yet.",
+  "alerts": "allDay"
+ },
+ {
+  "id": "fe-s13-r15",
+  "sport": "Formula E",
+  "title": "⚡ Formula E Dutch E-Prix – time TBC",
+  "start": "2027-06-19",
+  "mins": 75,
+  "where": "Circuit Zandvoort",
+  "note": "Round 15\nStart time not published yet.",
+  "alerts": "allDay"
+ },
+ {
+  "id": "fe-s13-r16",
+  "sport": "Formula E",
+  "title": "⚡ Formula E Madrid E-Prix – time TBC",
+  "start": "2027-06-26",
+  "mins": 75,
+  "where": "Circuito del Jarama",
+  "note": "Round 16\nStart time not published yet.",
+  "alerts": "allDay"
+ },
+ {
+  "id": "fe-s13-r17",
+  "sport": "Formula E",
+  "title": "⚡ Formula E Madrid E-Prix – time TBC",
+  "start": "2027-06-27",
+  "mins": 75,
+  "where": "Circuito del Jarama",
+  "note": "Round 17\nStart time not published yet.",
+  "alerts": "allDay"
+ },
+ {
+  "id": "fe-s13-r18",
+  "sport": "Formula E",
+  "title": "⚡ Formula E Shanghai E-Prix – time TBC",
+  "start": "2027-07-10",
+  "mins": 75,
+  "where": "Shanghai International Circuit",
+  "note": "Round 18\nStart time not published yet. Likely to be early morning, UK time.",
+  "alerts": "allDay"
+ },
+ {
+  "id": "fe-s13-r19",
+  "sport": "Formula E",
+  "title": "⚡ Formula E Shanghai E-Prix – time TBC",
+  "start": "2027-07-11",
+  "mins": 75,
+  "where": "Shanghai International Circuit",
+  "note": "Round 19\nStart time not published yet. Likely to be early morning, UK time.",
+  "alerts": "allDay"
+ },
+ {
+  "id": "fe-s13-r20",
+  "sport": "Formula E",
+  "title": "⚡ Formula E Tokyo E-Prix – time TBC",
+  "start": "2027-07-24",
+  "mins": 75,
+  "where": "Tokyo Street Circuit",
+  "note": "Round 20\nStart time not published yet. Likely to be early morning, UK time.",
+  "alerts": "allDay"
+ },
+ {
+  "id": "fe-s13-r21",
+  "sport": "Formula E",
+  "title": "⚡ Formula E Tokyo E-Prix – time TBC",
+  "start": "2027-07-25",
+  "mins": 75,
+  "where": "Tokyo Street Circuit",
+  "note": "Round 21\nStart time not published yet. Likely to be early morning, UK time.",
+  "alerts": "allDay"
+ }
+]
