@@ -1,8 +1,8 @@
 {
-  "checked": "2026-12-20T05:16:26.159Z",
+  "checked": "2026-12-20T12:36:07.459Z",
   "events": 199,
   "sources": {
-    "rugby": "ok (26 upcoming)",
+    "rugby": "FAILED, using last good copy: HTTP 401 from api.wr-rims-prod.pulselive.com",
     "f1": "ok (120 upcoming)",
     "formulaE": "ok (21 upcoming)",
     "darts": "ok (3 upcoming)",
