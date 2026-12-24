@@ -21,6 +21,16 @@
  },
  {
   "sport": "World Darts Championship",
+  "start": "2026-12-27T19:00:00.000Z",
+  "mins": 240,
+  "where": "Alexandra Palace, London",
+  "alerts": "big",
+  "id": "darts-2027-m102",
+  "title": "🎯 Littler v Scott Williams (World Darts round 3)",
+  "note": "Third of 3 matches in the evening session, which starts at 19:00."
+ },
+ {
+  "sport": "World Darts Championship",
   "start": "2027-01-02T19:00:00.000Z",
   "mins": 240,
   "where": "Alexandra Palace, London",
