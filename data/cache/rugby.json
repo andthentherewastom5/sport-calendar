@@ -1,15 +1,5 @@
 [
  {
-  "id": "rugby-e44a557f-9396-4ff0-9021-735ffc030204",
-  "sport": "Northampton Saints",
-  "title": "🏉 Harlequins v Saints",
-  "start": "2026-12-28T17:00:00.000Z",
-  "mins": 120,
-  "where": "Allianz Stadium, London",
-  "note": "English Premiership",
-  "alerts": "big"
- },
- {
   "id": "rugby-96bf8fa7-2b30-4f80-a262-4cf8920925cd",
   "sport": "Northampton Saints",
   "title": "🏉 Saints v Sale Sharks",
@@ -42,12 +32,22 @@
  {
   "id": "rugby-edab9bb1-ee78-47a8-a61c-b1554f7b421b",
   "sport": "Northampton Saints",
-  "title": "🏉 Bath Rugby v Saints – date & time TBC",
-  "start": "2027-01-23",
+  "title": "🏉 Bath Rugby v Saints",
+  "start": "2027-01-23T14:00:00.000Z",
   "mins": 120,
   "where": "Recreation Ground, Bath",
-  "note": "English Premiership\nKick-off not confirmed. The match may move to another day that weekend.",
-  "alerts": "allDay"
+  "note": "English Premiership",
+  "alerts": "big"
+ },
+ {
+  "id": "rugby-f3670838-a642-4e55-ab98-be43c1be9d4d",
+  "sport": "Northampton Saints",
+  "title": "🏉 Saints v Newcastle Red Bulls",
+  "start": "2027-01-30T14:00:00.000Z",
+  "mins": 120,
+  "where": "Franklin's Gardens, Northampton",
+  "note": "Premiership Rugby Cup",
+  "alerts": "big"
  },
  {
   "id": "rugby-c8f398a3-2825-4b41-a1bd-25aa13ac9953",
@@ -57,6 +57,16 @@
   "mins": 120,
   "where": "Aviva Stadium, Dublin",
   "note": "Six Nations",
+  "alerts": "big"
+ },
+ {
+  "id": "rugby-19b9995d-b9a8-4d01-add9-5aacd39bb5a9",
+  "sport": "Northampton Saints",
+  "title": "🏉 Saints v Saracens",
+  "start": "2027-02-13T14:30:00.000Z",
+  "mins": 120,
+  "where": "Franklin's Gardens, Northampton",
+  "note": "Premiership Rugby Cup",
   "alerts": "big"
  },
  {
@@ -70,6 +80,16 @@
   "alerts": "big"
  },
  {
+  "id": "rugby-a7ac8fb9-3c74-452c-8dd8-43ce7d07391d",
+  "sport": "Northampton Saints",
+  "title": "🏉 Saints v Harlequins",
+  "start": "2027-02-19T19:45:00.000Z",
+  "mins": 120,
+  "where": "Franklin's Gardens, Northampton",
+  "note": "Premiership Rugby Cup",
+  "alerts": "big"
+ },
+ {
   "id": "rugby-db24d247-a5a5-4b5f-855c-58cd54766cc4",
   "sport": "England Rugby (Men)",
   "title": "🏉 England v Italy",
@@ -77,6 +97,16 @@
   "mins": 120,
   "where": "Allianz Stadium, London",
   "note": "Six Nations",
+  "alerts": "big"
+ },
+ {
+  "id": "rugby-e40c2252-c70d-4a33-b336-960647d939ee",
+  "sport": "Northampton Saints",
+  "title": "🏉 Leicester Tigers v Saints",
+  "start": "2027-02-27T15:00:00.000Z",
+  "mins": 120,
+  "where": "Mattioli Woods Welford Road Stadium, Leicester",
+  "note": "Premiership Rugby Cup",
   "alerts": "big"
  },
  {
