@@ -41,6 +41,16 @@
  },
  {
   "sport": "World Darts Championship",
+  "start": "2027-01-01T19:00:00.000Z",
+  "mins": 240,
+  "where": "Alexandra Palace, London",
+  "alerts": "big",
+  "id": "darts-2027-m124",
+  "title": "🎯 Littler v Rob Cross (World Darts quarter-final)",
+  "note": "Second of 2 matches in the evening session, which starts at 19:00."
+ },
+ {
+  "sport": "World Darts Championship",
   "start": "2027-01-02T19:00:00.000Z",
   "mins": 240,
   "where": "Alexandra Palace, London",

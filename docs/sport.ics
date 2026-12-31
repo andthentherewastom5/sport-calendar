@@ -68,6 +68,26 @@ DESCRIPTION:🎯 Littler v Cor Dekker (World Darts round 4)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
+UID:darts-2027-m124@my-sport
+DTSTAMP:20261201T013648Z
+DTSTART:20270101T190000Z
+DTEND:20270101T230000Z
+SUMMARY:🎯 Littler v Rob Cross (World Darts quarter-final)
+LOCATION:Alexandra Palace\, London
+DESCRIPTION:Second of 2 matches in the evening session\, which starts at 1
+ 9:00.
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-P1D
+DESCRIPTION:🎯 Littler v Rob Cross (World Darts quarter-final)
+END:VALARM
+BEGIN:VALARM
+ACTION:DISPLAY
+TRIGGER:-PT30M
+DESCRIPTION:🎯 Littler v Rob Cross (World Darts quarter-final)
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
 UID:darts-2027-m125@my-sport
 DTSTAMP:20261201T103714Z
 DTSTART:20270102T190000Z
