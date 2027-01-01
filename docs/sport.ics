@@ -88,23 +88,23 @@ DESCRIPTION:🎯 Littler v Rob Cross (World Darts quarter-final)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
-UID:darts-2027-m125@my-sport
-DTSTAMP:20261201T103714Z
+UID:darts-2027-m126@my-sport
+DTSTAMP:20261201T001945Z
 DTSTART:20270102T190000Z
 DTEND:20270102T230000Z
-SUMMARY:🎯 World Darts semi-finals – if Littler gets through
+SUMMARY:🎯 Littler v Luke Humphries (World Darts semi-final)
 LOCATION:Alexandra Palace\, London
-DESCRIPTION:This disappears if Littler is knocked out.\nSome listings say 
- 7.30pm.
+DESCRIPTION:Second of 2 matches in the evening session\, which starts at 1
+ 9:00.\nSome listings say 7.30pm.
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-P1D
-DESCRIPTION:🎯 World Darts semi-finals – if Littler gets through
+DESCRIPTION:🎯 Littler v Luke Humphries (World Darts semi-final)
 END:VALARM
 BEGIN:VALARM
 ACTION:DISPLAY
 TRIGGER:-PT30M
-DESCRIPTION:🎯 World Darts semi-finals – if Littler gets through
+DESCRIPTION:🎯 Littler v Luke Humphries (World Darts semi-final)
 END:VALARM
 END:VEVENT
 BEGIN:VEVENT
